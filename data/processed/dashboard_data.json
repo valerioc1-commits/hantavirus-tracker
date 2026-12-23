@@ -1,0 +1,4295 @@
+{
+  "metadata": {
+    "cdc": {
+      "publisher": "CDC",
+      "title": "Public Hantavirus Case View",
+      "page": "https://www.cdc.gov/hantavirus/data-research/cases/index.html",
+      "dashboard": "https://gis.cdc.gov/grasp/HantaviruscaseView/index.html",
+      "endpoint": "https://gis.cdc.gov/HantavirusCaseViewAPI/GetData_JSON_ByYear?appVersion=Public",
+      "retrieved": "2026-12-23",
+      "coverage": "Cases confirmed through 2023; onset year (including retrospective pre-1993 and unknown)",
+      "expected_total": 890,
+      "expected_rows": 799,
+      "sha256": "c91e1c8305fceb6132f71648176582ef69be9f457f8ef8b091525dc96af7c6e9"
+    },
+    "who": {
+      "publisher": "WHO",
+      "title": "Disease Outbreak News: MV Hondius",
+      "reviewed": "2026-12-23",
+      "coverage": "5 published reports, 4 May–2 July 2026",
+      "method": "Manually transcribed and reconciled aggregate totals; no patient records."
+    }
+  },
+  "quality": {
+    "cdc_raw_rows": 799,
+    "cdc_grouped_rows": 518,
+    "cdc_cases": 890,
+    "cdc_unknown_outcome_cases": 5,
+    "cdc_unknown_onset_cases": 2,
+    "cdc_pre_1993_cases": 31,
+    "who_report_count": 5,
+    "checks": "passed"
+  },
+  "us": [
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 7
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 7
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2000",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2001",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2005",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 6
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2006",
+      "outcome": "Unknown",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2013",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2015",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2020",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2022",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "2023",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "05",
+      "state_name": "Arkansas",
+      "onset_period": "2009",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 6
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2000",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2010",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 6
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2013",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2016",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2017",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2017",
+      "outcome": "Unknown",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2018",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2019",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1998",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2000",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2004",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 10
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2005",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2009",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2010",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2013",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2015",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 8
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2016",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2018",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2021",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "2023",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "09",
+      "state_name": "Connecticut",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "10",
+      "state_name": "Delaware",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "11",
+      "state_name": "District of Columbia",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "12",
+      "state_name": "Florida",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "12",
+      "state_name": "Florida",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "12",
+      "state_name": "Florida",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2001",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "onset_period": "1996",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "onset_period": "2016",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "18",
+      "state_name": "Indiana",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "18",
+      "state_name": "Indiana",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "18",
+      "state_name": "Indiana",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "18",
+      "state_name": "Indiana",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "1997",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1996",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "2000",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "onset_period": "Unknown",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "2022",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "23",
+      "state_name": "Maine",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "24",
+      "state_name": "Maryland",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "25",
+      "state_name": "Massachusetts",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "26",
+      "state_name": "Michigan",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "26",
+      "state_name": "Michigan",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "27",
+      "state_name": "Minnesota",
+      "onset_period": "2009",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "27",
+      "state_name": "Minnesota",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1998",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2001",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2004",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2013",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "onset_period": "2021",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "2005",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1998",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2004",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2010",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2017",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2019",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2020",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2021",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "2023",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "onset_period": "Unknown",
+      "outcome": "Unknown",
+      "cases": 1
+    },
+    {
+      "state_fips": "33",
+      "state_name": "New Hampshire",
+      "onset_period": "2019",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 8
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 10
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1998",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 5
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 7
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2000",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2001",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2004",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2010",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2013",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2016",
+      "outcome": "Dead",
+      "cases": 5
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2017",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2019",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2022",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "2023",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "onset_period": "2017",
+      "outcome": "Unknown",
+      "cases": 1
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "37",
+      "state_name": "North Carolina",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2018",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2021",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2001",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2013",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "onset_period": "1993",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "onset_period": "1997",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "onset_period": "2022",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "44",
+      "state_name": "Rhode Island",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2005",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2019",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "47",
+      "state_name": "Tennessee",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "47",
+      "state_name": "Tennessee",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1996",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1997",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2001",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2005",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2007",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2013",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 5
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "1996",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2000",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2001",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2009",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2014",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2016",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2017",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2017",
+      "outcome": "Unknown",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "2023",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "Before 1993",
+      "outcome": "Alive",
+      "cases": 3
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 4
+    },
+    {
+      "state_fips": "50",
+      "state_name": "Vermont",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "50",
+      "state_name": "Vermont",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "51",
+      "state_name": "Virginia",
+      "onset_period": "2004",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1994",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1994",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1995",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1995",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1996",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1996",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1997",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1998",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1999",
+      "outcome": "Alive",
+      "cases": 4
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2000",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2001",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2002",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2003",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2005",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2006",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2006",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2007",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2008",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2009",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2009",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2010",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2011",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2017",
+      "outcome": "Dead",
+      "cases": 3
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2019",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2021",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "2023",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "onset_period": "Before 1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "54",
+      "state_name": "West Virginia",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "54",
+      "state_name": "West Virginia",
+      "onset_period": "2012",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "55",
+      "state_name": "Wisconsin",
+      "onset_period": "1997",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "55",
+      "state_name": "Wisconsin",
+      "onset_period": "2015",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "55",
+      "state_name": "Wisconsin",
+      "onset_period": "2016",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "55",
+      "state_name": "Wisconsin",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "1993",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "1999",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2002",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2003",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2004",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2005",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2008",
+      "outcome": "Dead",
+      "cases": 2
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2011",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2012",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2014",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2015",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2016",
+      "outcome": "Dead",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2017",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2018",
+      "outcome": "Alive",
+      "cases": 2
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2020",
+      "outcome": "Alive",
+      "cases": 1
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "onset_period": "2022",
+      "outcome": "Alive",
+      "cases": 1
+    }
+  ],
+  "years": [
+    {
+      "onset_period": "1993",
+      "cases": 48,
+      "deaths": 27,
+      "alive": 21,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "1994",
+      "cases": 32,
+      "deaths": 12,
+      "alive": 20,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "1995",
+      "cases": 24,
+      "deaths": 10,
+      "alive": 14,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "1996",
+      "cases": 22,
+      "deaths": 7,
+      "alive": 15,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "1997",
+      "cases": 23,
+      "deaths": 5,
+      "alive": 18,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "1998",
+      "cases": 33,
+      "deaths": 9,
+      "alive": 24,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "1999",
+      "cases": 43,
+      "deaths": 14,
+      "alive": 29,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2000",
+      "cases": 46,
+      "deaths": 11,
+      "alive": 35,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2001",
+      "cases": 11,
+      "deaths": 3,
+      "alive": 8,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2002",
+      "cases": 23,
+      "deaths": 10,
+      "alive": 13,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2003",
+      "cases": 31,
+      "deaths": 9,
+      "alive": 22,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2004",
+      "cases": 27,
+      "deaths": 5,
+      "alive": 22,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2005",
+      "cases": 34,
+      "deaths": 10,
+      "alive": 24,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2006",
+      "cases": 41,
+      "deaths": 17,
+      "alive": 23,
+      "unknown_outcome": 1
+    },
+    {
+      "onset_period": "2007",
+      "cases": 29,
+      "deaths": 12,
+      "alive": 17,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2008",
+      "cases": 24,
+      "deaths": 12,
+      "alive": 12,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2009",
+      "cases": 20,
+      "deaths": 5,
+      "alive": 15,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2010",
+      "cases": 22,
+      "deaths": 6,
+      "alive": 16,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2011",
+      "cases": 24,
+      "deaths": 12,
+      "alive": 12,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2012",
+      "cases": 30,
+      "deaths": 12,
+      "alive": 18,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2013",
+      "cases": 21,
+      "deaths": 9,
+      "alive": 12,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2014",
+      "cases": 35,
+      "deaths": 14,
+      "alive": 21,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2015",
+      "cases": 25,
+      "deaths": 6,
+      "alive": 19,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2016",
+      "cases": 38,
+      "deaths": 13,
+      "alive": 25,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2017",
+      "cases": 36,
+      "deaths": 9,
+      "alive": 24,
+      "unknown_outcome": 3
+    },
+    {
+      "onset_period": "2018",
+      "cases": 23,
+      "deaths": 5,
+      "alive": 18,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2019",
+      "cases": 20,
+      "deaths": 6,
+      "alive": 14,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2020",
+      "cases": 17,
+      "deaths": 3,
+      "alive": 14,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2021",
+      "cases": 16,
+      "deaths": 5,
+      "alive": 11,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2022",
+      "cases": 13,
+      "deaths": 4,
+      "alive": 9,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "2023",
+      "cases": 26,
+      "deaths": 7,
+      "alive": 19,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "Before 1993",
+      "cases": 31,
+      "deaths": 19,
+      "alive": 12,
+      "unknown_outcome": 0
+    },
+    {
+      "onset_period": "Unknown",
+      "cases": 2,
+      "deaths": 1,
+      "alive": 0,
+      "unknown_outcome": 1
+    }
+  ],
+  "states": [
+    {
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "cases": 129,
+      "deaths": 54,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "08",
+      "state_name": "Colorado",
+      "cases": 121,
+      "deaths": 45,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "04",
+      "state_name": "Arizona",
+      "cases": 92,
+      "deaths": 32,
+      "unknown_outcome": 1
+    },
+    {
+      "state_fips": "06",
+      "state_name": "California",
+      "cases": 79,
+      "deaths": 24,
+      "unknown_outcome": 1
+    },
+    {
+      "state_fips": "53",
+      "state_name": "Washington",
+      "cases": 61,
+      "deaths": 20,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "48",
+      "state_name": "Texas",
+      "cases": 49,
+      "deaths": 14,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "49",
+      "state_name": "Utah",
+      "cases": 48,
+      "deaths": 20,
+      "unknown_outcome": 1
+    },
+    {
+      "state_fips": "30",
+      "state_name": "Montana",
+      "cases": 46,
+      "deaths": 11,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "32",
+      "state_name": "Nevada",
+      "cases": 39,
+      "deaths": 15,
+      "unknown_outcome": 1
+    },
+    {
+      "state_fips": "41",
+      "state_name": "Oregon",
+      "cases": 27,
+      "deaths": 5,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "16",
+      "state_name": "Idaho",
+      "cases": 25,
+      "deaths": 5,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "46",
+      "state_name": "South Dakota",
+      "cases": 21,
+      "deaths": 6,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "20",
+      "state_name": "Kansas",
+      "cases": 20,
+      "deaths": 7,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "38",
+      "state_name": "North Dakota",
+      "cases": 20,
+      "deaths": 9,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "56",
+      "state_name": "Wyoming",
+      "cases": 19,
+      "deaths": 8,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "19",
+      "state_name": "Iowa",
+      "cases": 12,
+      "deaths": 4,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "31",
+      "state_name": "Nebraska",
+      "cases": 9,
+      "deaths": 5,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "40",
+      "state_name": "Oklahoma",
+      "cases": 9,
+      "deaths": 5,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "42",
+      "state_name": "Pennsylvania",
+      "cases": 9,
+      "deaths": 4,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "22",
+      "state_name": "Louisiana",
+      "cases": 8,
+      "deaths": 3,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "17",
+      "state_name": "Illinois",
+      "cases": 6,
+      "deaths": 2,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "36",
+      "state_name": "New York",
+      "cases": 6,
+      "deaths": 2,
+      "unknown_outcome": 1
+    },
+    {
+      "state_fips": "55",
+      "state_name": "Wisconsin",
+      "cases": 5,
+      "deaths": 1,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "18",
+      "state_name": "Indiana",
+      "cases": 4,
+      "deaths": 2,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "12",
+      "state_name": "Florida",
+      "cases": 3,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "11",
+      "state_name": "District of Columbia",
+      "cases": 2,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "24",
+      "state_name": "Maryland",
+      "cases": 2,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "26",
+      "state_name": "Michigan",
+      "cases": 2,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "27",
+      "state_name": "Minnesota",
+      "cases": 2,
+      "deaths": 1,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "47",
+      "state_name": "Tennessee",
+      "cases": 2,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "50",
+      "state_name": "Vermont",
+      "cases": 2,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "54",
+      "state_name": "West Virginia",
+      "cases": 2,
+      "deaths": 1,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "05",
+      "state_name": "Arkansas",
+      "cases": 1,
+      "deaths": 1,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "09",
+      "state_name": "Connecticut",
+      "cases": 1,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "10",
+      "state_name": "Delaware",
+      "cases": 1,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "23",
+      "state_name": "Maine",
+      "cases": 1,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "25",
+      "state_name": "Massachusetts",
+      "cases": 1,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "33",
+      "state_name": "New Hampshire",
+      "cases": 1,
+      "deaths": 1,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "37",
+      "state_name": "North Carolina",
+      "cases": 1,
+      "deaths": 0,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "44",
+      "state_name": "Rhode Island",
+      "cases": 1,
+      "deaths": 1,
+      "unknown_outcome": 0
+    },
+    {
+      "state_fips": "51",
+      "state_name": "Virginia",
+      "cases": 1,
+      "deaths": 1,
+      "unknown_outcome": 0
+    }
+  ],
+  "timeline": [
+    {
+      "event_id": "mv-hondius-2026",
+      "report_id": "DON599",
+      "published_date": "2026-05-04",
+      "as_of_date": "2026-05-04",
+      "confirmed": 2,
+      "probable": 0,
+      "suspected": 5,
+      "inconclusive": 0,
+      "reported_deaths": 3,
+      "confirmed_deaths": null,
+      "probable_deaths": null,
+      "status": "under investigation",
+      "revision_note": "Initial report; most cases were suspected",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON599",
+      "total_reported": 7,
+      "reported_death_ratio_pct": 42.9
+    },
+    {
+      "event_id": "mv-hondius-2026",
+      "report_id": "DON600",
+      "published_date": "2026-05-08",
+      "as_of_date": "2026-05-08",
+      "confirmed": 6,
+      "probable": 2,
+      "suspected": 0,
+      "inconclusive": 0,
+      "reported_deaths": 3,
+      "confirmed_deaths": 2,
+      "probable_deaths": 1,
+      "status": "under investigation",
+      "revision_note": "Case classifications revised following testing",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON600",
+      "total_reported": 8,
+      "reported_death_ratio_pct": 37.5
+    },
+    {
+      "event_id": "mv-hondius-2026",
+      "report_id": "DON601",
+      "published_date": "2026-05-13",
+      "as_of_date": "2026-05-13",
+      "confirmed": 8,
+      "probable": 2,
+      "suspected": 0,
+      "inconclusive": 1,
+      "reported_deaths": 3,
+      "confirmed_deaths": 2,
+      "probable_deaths": 1,
+      "status": "under investigation",
+      "revision_note": "One result remained inconclusive",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON601",
+      "total_reported": 11,
+      "reported_death_ratio_pct": 27.3
+    },
+    {
+      "event_id": "mv-hondius-2026",
+      "report_id": "DON604",
+      "published_date": "2026-05-28",
+      "as_of_date": "2026-05-27",
+      "confirmed": 11,
+      "probable": 2,
+      "suspected": 0,
+      "inconclusive": 0,
+      "reported_deaths": 3,
+      "confirmed_deaths": 2,
+      "probable_deaths": 1,
+      "status": "under investigation",
+      "revision_note": "Previously inconclusive result was negative and removed; three additional confirmed cases",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON604",
+      "total_reported": 13,
+      "reported_death_ratio_pct": 23.1
+    },
+    {
+      "event_id": "mv-hondius-2026",
+      "report_id": "DON611",
+      "published_date": "2026-07-02",
+      "as_of_date": "2026-07-02",
+      "confirmed": 12,
+      "probable": 1,
+      "suspected": 0,
+      "inconclusive": 0,
+      "reported_deaths": 3,
+      "confirmed_deaths": 2,
+      "probable_deaths": 1,
+      "status": "contained",
+      "revision_note": "One probable case became laboratory-confirmed; WHO reported containment",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+      "total_reported": 13,
+      "reported_death_ratio_pct": 23.1
+    }
+  ],
+  "latest": [
+    {
+      "event_id": "mv-hondius-2026",
+      "report_id": "DON611",
+      "published_date": "2026-07-02",
+      "as_of_date": "2026-07-02",
+      "confirmed": 12,
+      "probable": 1,
+      "suspected": 0,
+      "inconclusive": 0,
+      "reported_deaths": 3,
+      "confirmed_deaths": 2,
+      "probable_deaths": 1,
+      "status": "contained",
+      "revision_note": "One probable case became laboratory-confirmed; WHO reported containment",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+      "total_reported": 13,
+      "reported_death_ratio_pct": 23.1
+    }
+  ]
+}

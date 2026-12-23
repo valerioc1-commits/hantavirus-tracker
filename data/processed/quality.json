@@ -1,0 +1,10 @@
+{
+  "cdc_raw_rows": 799,
+  "cdc_grouped_rows": 518,
+  "cdc_cases": 890,
+  "cdc_unknown_outcome_cases": 5,
+  "cdc_unknown_onset_cases": 2,
+  "cdc_pre_1993_cases": 31,
+  "who_report_count": 5,
+  "checks": "passed"
+}

@@ -1,0 +1,32 @@
+// Create each measure separately on the indicated table.
+US Cases = SUM('US Surveillance'[cases])
+
+US Recorded Deaths =
+CALCULATE([US Cases], KEEPFILTERS('US Surveillance'[outcome] = "Dead"))
+
+US Unknown Outcome =
+CALCULATE([US Cases], KEEPFILTERS('US Surveillance'[outcome] = "Unknown"))
+
+US Known Outcome = [US Cases] - COALESCE([US Unknown Outcome],0)
+
+US Deaths Known Outcome Ratio =
+DIVIDE([US Recorded Deaths], [US Known Outcome])
+
+// WHO report selector: if more than one date is selected,
+// the latest report in current filter context is used; the earlier
+// cumulative snapshots are not summed. Model presently contains one event.
+WHO Selected Report Date = MAX('WHO Reports'[published_date])
+
+WHO Reported Cases =
+VAR reportDate = [WHO Selected Report Date]
+RETURN CALCULATE(MAX('WHO Reports'[total_reported]), KEEPFILTERS('WHO Reports'[published_date] = reportDate))
+
+WHO Confirmed Cases =
+VAR reportDate = [WHO Selected Report Date]
+RETURN CALCULATE(MAX('WHO Reports'[confirmed]), KEEPFILTERS('WHO Reports'[published_date] = reportDate))
+
+WHO Reported Deaths =
+VAR reportDate = [WHO Selected Report Date]
+RETURN CALCULATE(MAX('WHO Reports'[reported_deaths]), KEEPFILTERS('WHO Reports'[published_date] = reportDate))
+
+WHO Deaths All Reported Ratio = DIVIDE([WHO Reported Deaths], [WHO Reported Cases])

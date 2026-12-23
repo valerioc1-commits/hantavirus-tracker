@@ -1,0 +1,519 @@
+state_fips,state_name,onset_period,outcome,cases
+04,Arizona,1993,Alive,7
+04,Arizona,1993,Dead,3
+04,Arizona,1994,Alive,7
+04,Arizona,1994,Dead,1
+04,Arizona,1996,Alive,2
+04,Arizona,1998,Alive,3
+04,Arizona,1999,Alive,2
+04,Arizona,1999,Dead,1
+04,Arizona,2000,Alive,3
+04,Arizona,2000,Dead,1
+04,Arizona,2001,Dead,1
+04,Arizona,2002,Alive,3
+04,Arizona,2004,Alive,2
+04,Arizona,2005,Alive,2
+04,Arizona,2005,Dead,4
+04,Arizona,2006,Alive,6
+04,Arizona,2006,Dead,4
+04,Arizona,2006,Unknown,1
+04,Arizona,2007,Alive,3
+04,Arizona,2007,Dead,3
+04,Arizona,2008,Alive,1
+04,Arizona,2009,Alive,1
+04,Arizona,2011,Alive,1
+04,Arizona,2011,Dead,1
+04,Arizona,2012,Dead,1
+04,Arizona,2013,Alive,3
+04,Arizona,2013,Dead,2
+04,Arizona,2014,Alive,1
+04,Arizona,2014,Dead,3
+04,Arizona,2015,Alive,1
+04,Arizona,2015,Dead,1
+04,Arizona,2016,Alive,3
+04,Arizona,2017,Alive,2
+04,Arizona,2020,Alive,2
+04,Arizona,2020,Dead,2
+04,Arizona,2022,Dead,1
+04,Arizona,2023,Alive,4
+04,Arizona,2023,Dead,2
+04,Arizona,Before 1993,Dead,1
+05,Arkansas,2009,Dead,1
+06,California,1994,Alive,2
+06,California,1994,Dead,1
+06,California,1995,Alive,1
+06,California,1995,Dead,1
+06,California,1996,Alive,1
+06,California,1997,Alive,1
+06,California,1998,Alive,2
+06,California,1999,Alive,3
+06,California,1999,Dead,3
+06,California,2000,Alive,6
+06,California,2000,Dead,2
+06,California,2002,Alive,2
+06,California,2003,Alive,4
+06,California,2003,Dead,1
+06,California,2004,Alive,3
+06,California,2006,Dead,2
+06,California,2009,Alive,3
+06,California,2010,Alive,3
+06,California,2010,Dead,1
+06,California,2012,Alive,6
+06,California,2012,Dead,2
+06,California,2013,Alive,2
+06,California,2013,Dead,1
+06,California,2014,Alive,1
+06,California,2015,Alive,2
+06,California,2016,Dead,1
+06,California,2017,Alive,3
+06,California,2017,Dead,1
+06,California,2017,Unknown,1
+06,California,2018,Alive,2
+06,California,2018,Dead,3
+06,California,2019,Alive,3
+06,California,2019,Dead,1
+06,California,2020,Alive,2
+06,California,2021,Alive,1
+06,California,2023,Alive,1
+06,California,Before 1993,Dead,4
+08,Colorado,1993,Alive,1
+08,Colorado,1993,Dead,4
+08,Colorado,1994,Dead,1
+08,Colorado,1995,Dead,1
+08,Colorado,1996,Alive,1
+08,Colorado,1997,Alive,2
+08,Colorado,1998,Alive,2
+08,Colorado,1998,Dead,3
+08,Colorado,1999,Alive,3
+08,Colorado,1999,Dead,1
+08,Colorado,2000,Alive,5
+08,Colorado,2000,Dead,2
+08,Colorado,2002,Alive,1
+08,Colorado,2003,Alive,4
+08,Colorado,2003,Dead,1
+08,Colorado,2004,Alive,3
+08,Colorado,2004,Dead,1
+08,Colorado,2005,Alive,10
+08,Colorado,2005,Dead,1
+08,Colorado,2006,Alive,4
+08,Colorado,2006,Dead,2
+08,Colorado,2007,Alive,2
+08,Colorado,2007,Dead,4
+08,Colorado,2008,Alive,4
+08,Colorado,2008,Dead,2
+08,Colorado,2009,Alive,1
+08,Colorado,2009,Dead,1
+08,Colorado,2010,Alive,2
+08,Colorado,2010,Dead,3
+08,Colorado,2011,Alive,2
+08,Colorado,2011,Dead,1
+08,Colorado,2012,Alive,2
+08,Colorado,2012,Dead,1
+08,Colorado,2013,Alive,1
+08,Colorado,2013,Dead,1
+08,Colorado,2014,Alive,3
+08,Colorado,2014,Dead,3
+08,Colorado,2015,Alive,2
+08,Colorado,2015,Dead,4
+08,Colorado,2016,Alive,8
+08,Colorado,2016,Dead,3
+08,Colorado,2017,Alive,5
+08,Colorado,2018,Alive,4
+08,Colorado,2018,Dead,1
+08,Colorado,2019,Alive,1
+08,Colorado,2020,Alive,1
+08,Colorado,2021,Alive,1
+08,Colorado,2021,Dead,2
+08,Colorado,2023,Alive,1
+08,Colorado,2023,Dead,1
+08,Colorado,Before 1993,Dead,1
+09,Connecticut,2014,Alive,1
+10,Delaware,2018,Alive,1
+11,District of Columbia,2018,Alive,2
+12,Florida,1993,Alive,1
+12,Florida,2010,Alive,1
+12,Florida,2012,Alive,1
+16,Idaho,1993,Dead,1
+16,Idaho,1994,Dead,1
+16,Idaho,1996,Alive,2
+16,Idaho,1997,Alive,1
+16,Idaho,1998,Alive,1
+16,Idaho,1999,Alive,1
+16,Idaho,1999,Dead,1
+16,Idaho,2001,Alive,2
+16,Idaho,2002,Dead,1
+16,Idaho,2003,Alive,1
+16,Idaho,2006,Alive,1
+16,Idaho,2008,Alive,2
+16,Idaho,2010,Alive,3
+16,Idaho,2011,Dead,1
+16,Idaho,2013,Alive,1
+16,Idaho,2018,Alive,1
+16,Idaho,2019,Alive,1
+16,Idaho,2021,Alive,1
+16,Idaho,2023,Alive,1
+16,Idaho,Before 1993,Alive,1
+17,Illinois,1996,Dead,1
+17,Illinois,2005,Alive,1
+17,Illinois,2012,Alive,1
+17,Illinois,2015,Alive,1
+17,Illinois,2016,Dead,1
+17,Illinois,2019,Alive,1
+18,Indiana,1994,Dead,1
+18,Indiana,1999,Dead,1
+18,Indiana,2015,Alive,1
+18,Indiana,2016,Alive,1
+19,Iowa,1997,Dead,1
+19,Iowa,1998,Alive,1
+19,Iowa,1999,Alive,2
+19,Iowa,2003,Dead,1
+19,Iowa,2008,Dead,1
+19,Iowa,2011,Alive,1
+19,Iowa,2012,Alive,1
+19,Iowa,2014,Alive,1
+19,Iowa,2014,Dead,1
+19,Iowa,2016,Alive,1
+19,Iowa,2021,Alive,1
+20,Kansas,1993,Alive,1
+20,Kansas,1993,Dead,1
+20,Kansas,1994,Dead,1
+20,Kansas,1996,Alive,1
+20,Kansas,1996,Dead,1
+20,Kansas,1997,Alive,2
+20,Kansas,1998,Alive,2
+20,Kansas,1999,Alive,2
+20,Kansas,2000,Dead,1
+20,Kansas,2008,Dead,1
+20,Kansas,2010,Alive,1
+20,Kansas,2017,Alive,1
+20,Kansas,2020,Alive,2
+20,Kansas,Before 1993,Alive,1
+20,Kansas,Before 1993,Dead,1
+20,Kansas,Unknown,Dead,1
+22,Louisiana,1993,Dead,1
+22,Louisiana,2007,Alive,1
+22,Louisiana,2007,Dead,1
+22,Louisiana,2008,Alive,2
+22,Louisiana,2013,Alive,1
+22,Louisiana,2022,Dead,1
+22,Louisiana,2023,Alive,1
+23,Maine,2011,Alive,1
+24,Maryland,2019,Alive,2
+25,Massachusetts,Before 1993,Alive,1
+26,Michigan,2016,Alive,1
+26,Michigan,2021,Alive,1
+27,Minnesota,2009,Dead,1
+27,Minnesota,2017,Alive,1
+30,Montana,1993,Dead,2
+30,Montana,1994,Alive,1
+30,Montana,1996,Alive,1
+30,Montana,1997,Alive,2
+30,Montana,1998,Alive,2
+30,Montana,1998,Dead,1
+30,Montana,1999,Alive,2
+30,Montana,2000,Alive,4
+30,Montana,2001,Alive,2
+30,Montana,2003,Alive,3
+30,Montana,2003,Dead,2
+30,Montana,2004,Alive,1
+30,Montana,2004,Dead,1
+30,Montana,2005,Alive,1
+30,Montana,2006,Alive,1
+30,Montana,2007,Alive,1
+30,Montana,2007,Dead,1
+30,Montana,2008,Alive,1
+30,Montana,2008,Dead,1
+30,Montana,2011,Alive,1
+30,Montana,2011,Dead,1
+30,Montana,2012,Alive,3
+30,Montana,2013,Alive,1
+30,Montana,2013,Dead,1
+30,Montana,2014,Alive,1
+30,Montana,2015,Alive,4
+30,Montana,2016,Alive,1
+30,Montana,2021,Alive,2
+30,Montana,2021,Dead,1
+31,Nebraska,1998,Alive,1
+31,Nebraska,2002,Alive,2
+31,Nebraska,2002,Dead,2
+31,Nebraska,2003,Alive,1
+31,Nebraska,2005,Dead,1
+31,Nebraska,2007,Dead,1
+31,Nebraska,2008,Dead,1
+32,Nevada,1993,Alive,2
+32,Nevada,1993,Dead,2
+32,Nevada,1994,Alive,2
+32,Nevada,1995,Alive,3
+32,Nevada,1995,Dead,1
+32,Nevada,1997,Alive,1
+32,Nevada,1998,Alive,4
+32,Nevada,1998,Dead,1
+32,Nevada,1999,Alive,1
+32,Nevada,2002,Dead,1
+32,Nevada,2003,Alive,1
+32,Nevada,2004,Alive,2
+32,Nevada,2004,Dead,1
+32,Nevada,2005,Alive,1
+32,Nevada,2006,Alive,1
+32,Nevada,2006,Dead,1
+32,Nevada,2010,Dead,1
+32,Nevada,2011,Alive,1
+32,Nevada,2011,Dead,1
+32,Nevada,2017,Dead,2
+32,Nevada,2019,Alive,1
+32,Nevada,2019,Dead,1
+32,Nevada,2020,Dead,1
+32,Nevada,2021,Dead,1
+32,Nevada,2022,Alive,1
+32,Nevada,2023,Alive,2
+32,Nevada,2023,Dead,1
+32,Nevada,Unknown,Unknown,1
+33,New Hampshire,2019,Dead,1
+35,New Mexico,1993,Alive,8
+35,New Mexico,1993,Dead,10
+35,New Mexico,1994,Alive,2
+35,New Mexico,1994,Dead,3
+35,New Mexico,1995,Alive,2
+35,New Mexico,1995,Dead,1
+35,New Mexico,1996,Alive,1
+35,New Mexico,1997,Alive,2
+35,New Mexico,1998,Alive,2
+35,New Mexico,1998,Dead,4
+35,New Mexico,1999,Alive,5
+35,New Mexico,1999,Dead,5
+35,New Mexico,2000,Alive,7
+35,New Mexico,2000,Dead,3
+35,New Mexico,2001,Alive,2
+35,New Mexico,2003,Alive,1
+35,New Mexico,2004,Alive,3
+35,New Mexico,2004,Dead,1
+35,New Mexico,2005,Alive,1
+35,New Mexico,2006,Alive,5
+35,New Mexico,2006,Dead,3
+35,New Mexico,2007,Alive,3
+35,New Mexico,2008,Dead,1
+35,New Mexico,2009,Alive,5
+35,New Mexico,2010,Alive,1
+35,New Mexico,2010,Dead,1
+35,New Mexico,2011,Alive,2
+35,New Mexico,2011,Dead,3
+35,New Mexico,2012,Dead,1
+35,New Mexico,2013,Alive,1
+35,New Mexico,2013,Dead,2
+35,New Mexico,2014,Alive,3
+35,New Mexico,2014,Dead,3
+35,New Mexico,2015,Alive,1
+35,New Mexico,2016,Alive,3
+35,New Mexico,2016,Dead,5
+35,New Mexico,2017,Alive,3
+35,New Mexico,2017,Dead,2
+35,New Mexico,2019,Alive,1
+35,New Mexico,2019,Dead,2
+35,New Mexico,2020,Alive,1
+35,New Mexico,2021,Alive,1
+35,New Mexico,2022,Alive,2
+35,New Mexico,2022,Dead,1
+35,New Mexico,2023,Alive,5
+35,New Mexico,2023,Dead,2
+35,New Mexico,Before 1993,Alive,2
+35,New Mexico,Before 1993,Dead,1
+36,New York,1995,Dead,1
+36,New York,2011,Dead,1
+36,New York,2012,Alive,1
+36,New York,2017,Alive,1
+36,New York,2017,Unknown,1
+36,New York,2020,Alive,1
+37,North Carolina,1995,Alive,1
+38,North Dakota,1993,Dead,1
+38,North Dakota,2000,Alive,2
+38,North Dakota,2006,Alive,1
+38,North Dakota,2006,Dead,1
+38,North Dakota,2008,Dead,1
+38,North Dakota,2009,Alive,1
+38,North Dakota,2014,Alive,1
+38,North Dakota,2014,Dead,1
+38,North Dakota,2015,Alive,1
+38,North Dakota,2016,Alive,1
+38,North Dakota,2018,Dead,1
+38,North Dakota,2021,Alive,1
+38,North Dakota,2021,Dead,1
+38,North Dakota,2022,Alive,1
+38,North Dakota,Before 1993,Alive,2
+38,North Dakota,Before 1993,Dead,3
+40,Oklahoma,1996,Alive,1
+40,Oklahoma,2001,Dead,1
+40,Oklahoma,2002,Dead,1
+40,Oklahoma,2013,Dead,2
+40,Oklahoma,2014,Dead,1
+40,Oklahoma,2018,Alive,1
+40,Oklahoma,2019,Alive,1
+40,Oklahoma,2022,Alive,1
+41,Oregon,1995,Alive,1
+41,Oregon,1995,Dead,2
+41,Oregon,1996,Alive,1
+41,Oregon,2005,Alive,2
+41,Oregon,2006,Dead,1
+41,Oregon,2007,Alive,1
+41,Oregon,2009,Alive,2
+41,Oregon,2010,Alive,3
+41,Oregon,2011,Alive,1
+41,Oregon,2011,Dead,1
+41,Oregon,2012,Alive,2
+41,Oregon,2013,Alive,1
+41,Oregon,2014,Alive,1
+41,Oregon,2016,Alive,1
+41,Oregon,2017,Alive,1
+41,Oregon,2018,Alive,1
+41,Oregon,2020,Alive,2
+41,Oregon,2022,Alive,1
+41,Oregon,2023,Alive,1
+41,Oregon,Before 1993,Dead,1
+42,Pennsylvania,1993,Alive,1
+42,Pennsylvania,1997,Dead,2
+42,Pennsylvania,1999,Alive,2
+42,Pennsylvania,2007,Alive,2
+42,Pennsylvania,2012,Dead,1
+42,Pennsylvania,2022,Dead,1
+44,Rhode Island,1994,Dead,1
+46,South Dakota,1995,Alive,3
+46,South Dakota,1997,Alive,1
+46,South Dakota,2000,Alive,1
+46,South Dakota,2002,Alive,1
+46,South Dakota,2004,Alive,1
+46,South Dakota,2005,Alive,1
+46,South Dakota,2005,Dead,1
+46,South Dakota,2006,Alive,1
+46,South Dakota,2006,Dead,1
+46,South Dakota,2007,Dead,1
+46,South Dakota,2011,Alive,1
+46,South Dakota,2012,Dead,1
+46,South Dakota,2019,Alive,1
+46,South Dakota,2019,Dead,1
+46,South Dakota,2020,Alive,1
+46,South Dakota,2022,Alive,1
+46,South Dakota,Before 1993,Alive,2
+46,South Dakota,Before 1993,Dead,1
+47,Tennessee,2016,Alive,1
+47,Tennessee,2017,Alive,1
+48,Texas,1993,Dead,1
+48,Texas,1994,Alive,1
+48,Texas,1995,Alive,1
+48,Texas,1995,Dead,1
+48,Texas,1996,Alive,1
+48,Texas,1996,Dead,2
+48,Texas,1997,Alive,3
+48,Texas,1997,Dead,1
+48,Texas,1999,Alive,2
+48,Texas,2000,Alive,2
+48,Texas,2001,Alive,1
+48,Texas,2002,Dead,3
+48,Texas,2003,Alive,4
+48,Texas,2003,Dead,2
+48,Texas,2004,Alive,1
+48,Texas,2005,Alive,2
+48,Texas,2005,Dead,2
+48,Texas,2006,Alive,2
+48,Texas,2007,Alive,2
+48,Texas,2007,Dead,1
+48,Texas,2008,Alive,1
+48,Texas,2013,Alive,1
+48,Texas,2014,Alive,5
+48,Texas,2015,Alive,2
+48,Texas,2017,Alive,2
+48,Texas,2018,Alive,1
+48,Texas,2021,Alive,1
+48,Texas,Before 1993,Dead,1
+49,Utah,1994,Alive,4
+49,Utah,1994,Dead,1
+49,Utah,1996,Alive,1
+49,Utah,1996,Dead,1
+49,Utah,1998,Alive,2
+49,Utah,2000,Alive,3
+49,Utah,2000,Dead,2
+49,Utah,2001,Dead,1
+49,Utah,2002,Alive,3
+49,Utah,2002,Dead,1
+49,Utah,2003,Alive,2
+49,Utah,2004,Alive,1
+49,Utah,2008,Dead,1
+49,Utah,2009,Dead,1
+49,Utah,2012,Dead,2
+49,Utah,2014,Alive,1
+49,Utah,2014,Dead,2
+49,Utah,2015,Alive,2
+49,Utah,2016,Dead,2
+49,Utah,2017,Dead,1
+49,Utah,2017,Unknown,1
+49,Utah,2018,Alive,1
+49,Utah,2019,Alive,1
+49,Utah,2020,Alive,1
+49,Utah,2022,Alive,1
+49,Utah,2023,Alive,1
+49,Utah,2023,Dead,1
+49,Utah,Before 1993,Alive,3
+49,Utah,Before 1993,Dead,4
+50,Vermont,2000,Alive,1
+50,Vermont,2016,Alive,1
+51,Virginia,2004,Dead,1
+53,Washington,1994,Alive,1
+53,Washington,1994,Dead,1
+53,Washington,1995,Alive,2
+53,Washington,1995,Dead,2
+53,Washington,1996,Alive,2
+53,Washington,1996,Dead,2
+53,Washington,1997,Alive,2
+53,Washington,1997,Dead,1
+53,Washington,1998,Alive,2
+53,Washington,1999,Alive,4
+53,Washington,1999,Dead,1
+53,Washington,2000,Alive,1
+53,Washington,2001,Alive,1
+53,Washington,2002,Alive,1
+53,Washington,2003,Alive,1
+53,Washington,2003,Dead,1
+53,Washington,2004,Alive,2
+53,Washington,2005,Alive,2
+53,Washington,2005,Dead,1
+53,Washington,2006,Alive,1
+53,Washington,2006,Dead,2
+53,Washington,2007,Alive,2
+53,Washington,2008,Alive,1
+53,Washington,2008,Dead,1
+53,Washington,2009,Alive,2
+53,Washington,2009,Dead,1
+53,Washington,2010,Alive,2
+53,Washington,2011,Alive,1
+53,Washington,2011,Dead,1
+53,Washington,2012,Dead,2
+53,Washington,2014,Alive,1
+53,Washington,2015,Alive,1
+53,Washington,2016,Alive,1
+53,Washington,2017,Alive,2
+53,Washington,2017,Dead,3
+53,Washington,2018,Alive,2
+53,Washington,2019,Alive,1
+53,Washington,2021,Alive,1
+53,Washington,2023,Alive,2
+53,Washington,Before 1993,Dead,1
+54,West Virginia,2004,Alive,1
+54,West Virginia,2012,Dead,1
+55,Wisconsin,1997,Alive,1
+55,Wisconsin,2015,Dead,1
+55,Wisconsin,2016,Alive,2
+55,Wisconsin,2017,Alive,1
+56,Wyoming,1993,Dead,1
+56,Wyoming,1999,Dead,1
+56,Wyoming,2002,Dead,1
+56,Wyoming,2003,Dead,1
+56,Wyoming,2004,Alive,2
+56,Wyoming,2005,Alive,1
+56,Wyoming,2008,Dead,2
+56,Wyoming,2011,Dead,1
+56,Wyoming,2012,Alive,1
+56,Wyoming,2014,Alive,1
+56,Wyoming,2015,Alive,1
+56,Wyoming,2016,Dead,1
+56,Wyoming,2017,Alive,1
+56,Wyoming,2018,Alive,2
+56,Wyoming,2020,Alive,1
+56,Wyoming,2022,Alive,1

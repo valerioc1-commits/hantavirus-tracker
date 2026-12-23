@@ -1,68 +1,60 @@
-\# 🦠 Hantavirus Outbreak Tracker
+# Hantavirus Surveillance & Outbreak Intelligence
 
+**Development branch · V2 prototype for portfolio review** | Christine Valerio
 
+A Python + SQLite public-health analytics project separating historical U.S. surveillance from the evolution of a documented international outbreak. The focus is trustworthy data engineering, auditability, and clear reporting rather than a real-time global map or a prediction.
 
-Real-time global Hantavirus case tracking dashboard — built with Python, GitHub Actions, and Power BI.
+[Open the redesigned dashboard (download HTML)](dashboard/index.html) · [Methods and data dictionary](docs/data-and-methods.md) · [Architecture](docs/architecture.md) · [Case study](docs/case-study.md) · [Power BI report handoff](powerbi/README.md)
 
+## The problem
 
+First-draft data ingestion combined overlapping reports and used an unrelated CDC endpoint. The version 2 redesign uses verified aggregate public sources, preserves changing case classifications, and makes the reporting cutoff explicit. It never combines CDC national historical figures with WHO event totals.
 
-\## 📡 Data Sources
+## What the reviewed snapshot shows
 
-\- WHO Disease Outbreak News (official reports)
+- **United States:** 890 published cases confirmed through 2023, including retrospective records; 799 source aggregate rows normalize to 518 unique state/onset/outcome groups. No individual records.
+- **MV Hondius:** five WHO report snapshots, 4 May – 2 July 2026. The final report identifies 13 reported cases (12 confirmed, one probable), three deaths and outbreak containment. This is a historical event, not a current risk assessment.
 
-\- WHO News RSS Feed
+Official sources: [CDC surveillance summary](https://www.cdc.gov/hantavirus/data-research/cases/index.html) · [WHO final outbreak report](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611)
 
-\- CDC Open Data API (US surveillance)
+## Reproduce the project
 
+Python 3.11+ required; no third-party packages necessary.
 
+```sh
+python scripts/build.py
+python -m unittest discover -s tests -v
+```
 
-\## 🔄 Update Frequency
+Open `dashboard/index.html` directly in your browser to explore the self-contained, four-section dashboard. It works without a server or login. Source CSVs are included for Power BI Desktop or spreadsheet tools. A reproducible `data/processed/hantavirus.sqlite` is generated locally (not committed). SQL views and dashboard KPIs use separate fact tables.
 
-Data is collected automatically every hour via GitHub Actions.
+To check source availability and stage a CDC candidate without altering the verified snapshot:
 
+```sh
+python scripts/check_sources.py
+```
 
+GitHub Actions validates the build on branch pushes and pull requests. Scheduled source checks are designed to run weekly once enabled on the default branch, not hourly. A changed or failed source requires review, and no raw or cleaned data is automatically pushed to the repository.
 
-\## 📁 Repository Structure
+## Repository layout
 
-\- `data/raw/` — Hourly raw CSV snapshots from all sources
+| Path | Purpose |
+|---|---|
+| `data/source/` | Reviewed public aggregate source snapshot and WHO report transcription |
+| `data/processed/` | Generated normalized facts, summary CSVs and data-quality results |
+| `sql/schema.sql` | SQLite facts and analytical views |
+| `scripts/` | Deterministic build and non-publishing candidate check |
+| `tests/` | Source validation, metric reconciliation and build tests |
+| `dashboard/` | Interactive standalone HTML and reusable template |
+| `powerbi/` | Import-ready model instructions, DAX measures and report theme |
+| `docs/` | Data dictionary, architecture, limitations and review plan |
 
-\- `data/cleaned/` — Processed data ready for Power BI
+## Portfolio and project status
 
-\- `scripts/collect.py` — Data collection pipeline
+- [x] Verified data sources, snapshot, validation and reconciliation
+- [x] Separate SQL tables, report revision handling and reproducible exports
+- [x] Interactive browser prototype and Power BI model-ready files
+- [x] Branch CI and source-check configuration
+- [ ] Native Power BI report and public hosted demo review before publication
 
-\- `scripts/clean.py` — Data cleaning and transformation (Step 2)
-
-\- `logs/` — Collection run logs
-
-\- `dashboard/` — Power BI dashboard files (Step 3)
-
-
-
-\## 🛠️ Tech Stack
-
-Python · pandas · BeautifulSoup · feedparser · GitHub Actions · Power BI
-
-
-
-\## 📊 Dashboard Features (In Progress)
-
-\- Global confirmed cases map
-
-\- US state-level breakdown
-
-\- Trend lines over time
-
-\- Filters by country, date, strain
-
-
-
-\## 🚧 Project Status
-
-\- \[x] Step 1: Data pipeline and automation
-
-\- \[ ] Step 2: Data cleaning and modeling
-
-\- \[ ] Step 3: Power BI visualizations
-
-\- \[ ] Step 4: Dashboard deployment
-
+This branch is for review; the original first draft remains on `main`. Not an official public health system, clinical tool or live alert service. No patient-level information or individual risk predictions.

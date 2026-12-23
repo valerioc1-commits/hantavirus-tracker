@@ -1,0 +1,9 @@
+# Preserve reviewed source bytes for SHA-256 verification.
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+data/source/cdc_annual_public.json -text

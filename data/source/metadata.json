@@ -1,0 +1,21 @@
+{
+  "cdc": {
+    "publisher": "CDC",
+    "title": "Public Hantavirus Case View",
+    "page": "https://www.cdc.gov/hantavirus/data-research/cases/index.html",
+    "dashboard": "https://gis.cdc.gov/grasp/HantaviruscaseView/index.html",
+    "endpoint": "https://gis.cdc.gov/HantavirusCaseViewAPI/GetData_JSON_ByYear?appVersion=Public",
+    "retrieved": "2026-12-23",
+    "coverage": "Cases confirmed through 2023; onset year (including retrospective pre-1993 and unknown)",
+    "expected_total": 890,
+    "expected_rows": 799,
+    "sha256": "c91e1c8305fceb6132f71648176582ef69be9f457f8ef8b091525dc96af7c6e9"
+  },
+  "who": {
+    "publisher": "WHO",
+    "title": "Disease Outbreak News: MV Hondius",
+    "reviewed": "2026-12-23",
+    "coverage": "5 published reports, 4 May–2 July 2026",
+    "method": "Manually transcribed and reconciled aggregate totals; no patient records."
+  }
+}

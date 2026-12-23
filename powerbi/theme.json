@@ -1,0 +1,14 @@
+{
+  "name": "Hantavirus Intelligence",
+  "dataColors": [
+    "#087f78",
+    "#d29a46",
+    "#769bb6",
+    "#a6404f",
+    "#9b70af",
+    "#436778"
+  ],
+  "background": "#f3f6f5",
+  "foreground": "#153043",
+  "tableAccent": "#087f78"
+}
