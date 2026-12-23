@@ -26,7 +26,7 @@ flowchart LR
 - Repeat build from repository root without dependencies, and verify generated outputs.
 - Source check failure is visible; no unreviewed updates published by automation.
 - Browser demo operates offline without an account. The native report opened and refreshed in Desktop; representative slicers and all four headline cards were checked. See [review record](review.md).
-- Original repository remains available on main. This is a development branch pending Christine's review.
+- The original first draft is preserved in Git history. The reviewed V2 is deployed from main via GitHub Pages.
 
 ## Future extensions
 
