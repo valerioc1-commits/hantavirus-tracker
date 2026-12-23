@@ -58,6 +58,7 @@ GitHub Actions validates the build on branch pushes and pull requests. Scheduled
 - [x] Interactive browser prototype and native four-page Power BI project draft
 - [x] Branch CI and source-check configuration
 - [x] Native Power BI Desktop rendering and representative interaction verification
-- [ ] Hosted demo review before publication
+- [x] Standalone dashboard browser review and logic tests
+- [ ] Hosted demo deployment and verification
 
 This branch is for review; the original first draft remains on `main`. Not an official public health system, clinical tool or live alert service. No patient-level information or individual risk predictions.
