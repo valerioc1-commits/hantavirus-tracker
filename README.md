@@ -4,7 +4,7 @@
 
 A Python + SQLite public-health analytics project separating historical U.S. surveillance from the evolution of a documented international outbreak. The focus is trustworthy data engineering, auditability, and clear reporting rather than a real-time global map or a prediction.
 
-[Open the redesigned dashboard (download HTML)](dashboard/index.html) · [Methods and data dictionary](docs/data-and-methods.md) · [Architecture](docs/architecture.md) · [Case study](docs/case-study.md) · [Power BI report handoff](powerbi/README.md)
+[Open the redesigned dashboard (download HTML)](dashboard/index.html) · [Methods and data dictionary](docs/data-and-methods.md) · [Architecture](docs/architecture.md) · [Case study](docs/case-study.md) · [Power BI project draft](powerbi/README.md)
 
 ## The problem
 
@@ -23,7 +23,9 @@ Python 3.11+ required; no third-party packages necessary.
 
 ```sh
 python scripts/build.py
+python powerbi/build_project.py
 python -m unittest discover -s tests -v
+node tests/test_dashboard.js # optional Node.js logic checks
 ```
 
 Open `dashboard/index.html` directly in your browser to explore the self-contained, four-section dashboard. It works without a server or login. Source CSVs are included for Power BI Desktop or spreadsheet tools. A reproducible `data/processed/hantavirus.sqlite` is generated locally (not committed). SQL views and dashboard KPIs use separate fact tables.
@@ -53,8 +55,8 @@ GitHub Actions validates the build on branch pushes and pull requests. Scheduled
 
 - [x] Verified data sources, snapshot, validation and reconciliation
 - [x] Separate SQL tables, report revision handling and reproducible exports
-- [x] Interactive browser prototype and Power BI model-ready files
+- [x] Interactive browser prototype and native four-page Power BI project draft
 - [x] Branch CI and source-check configuration
-- [ ] Native Power BI report and public hosted demo review before publication
+- [ ] Native Power BI Desktop render/interaction verification and hosted demo review before publication
 
 This branch is for review; the original first draft remains on `main`. Not an official public health system, clinical tool or live alert service. No patient-level information or individual risk predictions.

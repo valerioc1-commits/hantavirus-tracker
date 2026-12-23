@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "3a4b7167d194ff2e0608",
+  "position": {
+    "x": 20,
+    "y": 290,
+    "width": 610,
+    "height": 360,
+    "z": 1000,
+    "tabOrder": 310
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "Reporting area"
+                }
+              },
+              "queryRef": "US Surveillance.Reporting area",
+              "nativeQueryRef": "Reporting area",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "US reported cases"
+                }
+              },
+              "queryRef": "US Surveillance.US reported cases",
+              "nativeQueryRef": "US reported cases"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "US Surveillance"
+                  }
+                },
+                "Property": "US reported cases"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cases by reporting area'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "name": "Hantavirus",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "US Surveillance",
+        "columns": [
+          {
+            "name": "State FIPS",
+            "sourceColumn": "state_fips",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reporting area",
+            "sourceColumn": "state_name",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Onset period",
+            "sourceColumn": "onset_period",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Outcome",
+            "sourceColumn": "outcome",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cases",
+            "sourceColumn": "cases",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "US reported cases",
+            "expression": "SUM('US Surveillance'[Cases])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "US recorded deaths",
+            "expression": "CALCULATE([US reported cases], KEEPFILTERS('US Surveillance'[Outcome] = \"Dead\"))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "US unknown outcome",
+            "expression": "CALCULATE([US reported cases], KEEPFILTERS('US Surveillance'[Outcome] = \"Unknown\"))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "US known outcome ratio",
+            "expression": "DIVIDE([US recorded deaths], [US reported cases] - COALESCE([US unknown outcome],0))",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "US Surveillance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Binary.FromText(\"c3RhdGVfZmlwcyxzdGF0ZV9uYW1lLG9uc2V0X3BlcmlvZCxvdXRjb21lLGNhc2VzDQowNCxBcml6b25hLDE5OTMsQWxpdmUsNw0KMDQsQXJpem9uYSwxOTkzLERlYWQsMw0KMDQsQXJpem9uYSwxOTk0LEFsaXZlLDcNCjA0LEFyaXpvbmEsMTk5NCxEZWFkLDENCjA0LEFyaXpvbmEsMTk5NixBbGl2ZSwyDQowNCxBcml6b25hLDE5OTgsQWxpdmUsMw0KMDQsQXJpem9uYSwxOTk5LEFsaXZlLDINCjA0LEFyaXpvbmEsMTk5OSxEZWFkLDENCjA0LEFyaXpvbmEsMjAwMCxBbGl2ZSwzDQowNCxBcml6b25hLDIwMDAsRGVhZCwxDQowNCxBcml6b25hLDIwMDEsRGVhZCwxDQowNCxBcml6b25hLDIwMDIsQWxpdmUsMw0KMDQsQXJpem9uYSwyMDA0LEFsaXZlLDINCjA0LEFyaXpvbmEsMjAwNSxBbGl2ZSwyDQowNCxBcml6b25hLDIwMDUsRGVhZCw0DQowNCxBcml6b25hLDIwMDYsQWxpdmUsNg0KMDQsQXJpem9uYSwyMDA2LERlYWQsNA0KMDQsQXJpem9uYSwyMDA2LFVua25vd24sMQ0KMDQsQXJpem9uYSwyMDA3LEFsaXZlLDMNCjA0LEFyaXpvbmEsMjAwNyxEZWFkLDMNCjA0LEFyaXpvbmEsMjAwOCxBbGl2ZSwxDQowNCxBcml6b25hLDIwMDksQWxpdmUsMQ0KMDQsQXJpem9uYSwyMDExLEFsaXZlLDENCjA0LEFyaXpvbmEsMjAxMSxEZWFkLDENCjA0LEFyaXpvbmEsMjAxMixEZWFkLDENCjA0LEFyaXpvbmEsMjAxMyxBbGl2ZSwzDQowNCxBcml6b25hLDIwMTMsRGVhZCwyDQowNCxBcml6b25hLDIwMTQsQWxpdmUsMQ0KMDQsQXJpem9uYSwyMDE0LERlYWQsMw0KMDQsQXJpem9uYSwyMDE1LEFsaXZlLDENCjA0LEFyaXpvbmEsMjAxNSxEZWFkLDENCjA0LEFyaXpvbmEsMjAxNixBbGl2ZSwzDQowNCxBcml6b25hLDIwMTcsQWxpdmUsMg0KMDQsQXJpem9uYSwyMDIwLEFsaXZlLDINCjA0LEFyaXpvbmEsMjAyMCxEZWFkLDINCjA0LEFyaXpvbmEsMjAyMixEZWFkLDENCjA0LEFyaXpvbmEsMjAyMyxBbGl2ZSw0DQowNCxBcml6b25hLDIwMjMsRGVhZCwyDQowNCxBcml6b25hLEJlZm9yZSAxOTkzLERlYWQsMQ0KMDUsQXJrYW5zYXMsMjAwOSxEZWFkLDENCjA2LENhbGlmb3JuaWEsMTk5NCxBbGl2ZSwyDQowNixDYWxpZm9ybmlhLDE5OTQsRGVhZCwxDQowNixDYWxpZm9ybmlhLDE5OTUsQWxpdmUsMQ0KMDYsQ2FsaWZvcm5pYSwxOTk1LERlYWQsMQ0KMDYsQ2FsaWZvcm5pYSwxOTk2LEFsaXZlLDENCjA2LENhbGlmb3JuaWEsMTk5NyxBbGl2ZSwxDQowNixDYWxpZm9ybmlhLDE5OTgsQWxpdmUsMg0KMDYsQ2FsaWZvcm5pYSwxOTk5LEFsaXZlLDMNCjA2LENhbGlmb3JuaWEsMTk5OSxEZWFkLDMNCjA2LENhbGlmb3JuaWEsMjAwMCxBbGl2ZSw2DQowNixDYWxpZm9ybmlhLDIwMDAsRGVhZCwyDQowNixDYWxpZm9ybmlhLDIwMDIsQWxpdmUsMg0KMDYsQ2FsaWZvcm5pYSwyMDAzLEFsaXZlLDQNCjA2LENhbGlmb3JuaWEsMjAwMyxEZWFkLDENCjA2LENhbGlmb3JuaWEsMjAwNCxBbGl2ZSwzDQowNixDYWxpZm9ybmlhLDIwMDYsRGVhZCwyDQowNixDYWxpZm9ybmlhLDIwMDksQWxpdmUsMw0KMDYsQ2FsaWZvcm5pYSwyMDEwLEFsaXZlLDMNCjA2LENhbGlmb3JuaWEsMjAxMCxEZWFkLDENCjA2LENhbGlmb3JuaWEsMjAxMixBbGl2ZSw2DQowNixDYWxpZm9ybmlhLDIwMTIsRGVhZCwyDQowNixDYWxpZm9ybmlhLDIwMTMsQWxpdmUsMg0KMDYsQ2FsaWZvcm5pYSwyMDEzLERlYWQsMQ0KMDYsQ2FsaWZvcm5pYSwyMDE0LEFsaXZlLDENCjA2LENhbGlmb3JuaWEsMjAxNSxBbGl2ZSwyDQowNixDYWxpZm9ybmlhLDIwMTYsRGVhZCwxDQowNixDYWxpZm9ybmlhLDIwMTcsQWxpdmUsMw0KMDYsQ2FsaWZvcm5pYSwyMDE3LERlYWQsMQ0KMDYsQ2FsaWZvcm5pYSwyMDE3LFVua25vd24sMQ0KMDYsQ2FsaWZvcm5pYSwyMDE4LEFsaXZlLDINCjA2LENhbGlmb3JuaWEsMjAxOCxEZWFkLDMNCjA2LENhbGlmb3JuaWEsMjAxOSxBbGl2ZSwzDQowNixDYWxpZm9ybmlhLDIwMTksRGVhZCwxDQowNixDYWxpZm9ybmlhLDIwMjAsQWxpdmUsMg0KMDYsQ2FsaWZvcm5pYSwyMDIxLEFsaXZlLDENCjA2LENhbGlmb3JuaWEsMjAyMyxBbGl2ZSwxDQowNixDYWxpZm9ybmlhLEJlZm9yZSAxOTkzLERlYWQsNA0KMDgsQ29sb3JhZG8sMTk5MyxBbGl2ZSwxDQowOCxDb2xvcmFkbywxOTkzLERlYWQsNA0KMDgsQ29sb3JhZG8sMTk5NCxEZWFkLDENCjA4LENvbG9yYWRvLDE5OTUsRGVhZCwxDQowOCxDb2xvcmFkbywxOTk2LEFsaXZlLDENCjA4LENvbG9yYWRvLDE5OTcsQWxpdmUsMg0KMDgsQ29sb3JhZG8sMTk5OCxBbGl2ZSwyDQowOCxDb2xvcmFkbywxOTk4LERlYWQsMw0KMDgsQ29sb3JhZG8sMTk5OSxBbGl2ZSwzDQowOCxDb2xvcmFkbywxOTk5LERlYWQsMQ0KMDgsQ29sb3JhZG8sMjAwMCxBbGl2ZSw1DQowOCxDb2xvcmFkbywyMDAwLERlYWQsMg0KMDgsQ29sb3JhZG8sMjAwMixBbGl2ZSwxDQowOCxDb2xvcmFkbywyMDAzLEFsaXZlLDQNCjA4LENvbG9yYWRvLDIwMDMsRGVhZCwxDQowOCxDb2xvcmFkbywyMDA0LEFsaXZlLDMNCjA4LENvbG9yYWRvLDIwMDQsRGVhZCwxDQowOCxDb2xvcmFkbywyMDA1LEFsaXZlLDEwDQowOCxDb2xvcmFkbywyMDA1LERlYWQsMQ0KMDgsQ29sb3JhZG8sMjAwNixBbGl2ZSw0DQowOCxDb2xvcmFkbywyMDA2LERlYWQsMg0KMDgsQ29sb3JhZG8sMjAwNyxBbGl2ZSwyDQowOCxDb2xvcmFkbywyMDA3LERlYWQsNA0KMDgsQ29sb3JhZG8sMjAwOCxBbGl2ZSw0DQowOCxDb2xvcmFkbywyMDA4LERlYWQsMg0KMDgsQ29sb3JhZG8sMjAwOSxBbGl2ZSwxDQowOCxDb2xvcmFkbywyMDA5LERlYWQsMQ0KMDgsQ29sb3JhZG8sMjAxMCxBbGl2ZSwyDQowOCxDb2xvcmFkbywyMDEwLERlYWQsMw0KMDgsQ29sb3JhZG8sMjAxMSxBbGl2ZSwyDQowOCxDb2xvcmFkbywyMDExLERlYWQsMQ0KMDgsQ29sb3JhZG8sMjAxMixBbGl2ZSwyDQowOCxDb2xvcmFkbywyMDEyLERlYWQsMQ0KMDgsQ29sb3JhZG8sMjAxMyxBbGl2ZSwxDQowOCxDb2xvcmFkbywyMDEzLERlYWQsMQ0KMDgsQ29sb3JhZG8sMjAxNCxBbGl2ZSwzDQowOCxDb2xvcmFkbywyMDE0LERlYWQsMw0KMDgsQ29sb3JhZG8sMjAxNSxBbGl2ZSwyDQowOCxDb2xvcmFkbywyMDE1LERlYWQsNA0KMDgsQ29sb3JhZG8sMjAxNixBbGl2ZSw4DQowOCxDb2xvcmFkbywyMDE2LERlYWQsMw0KMDgsQ29sb3JhZG8sMjAxNyxBbGl2ZSw1DQowOCxDb2xvcmFkbywyMDE4LEFsaXZlLDQNCjA4LENvbG9yYWRvLDIwMTgsRGVhZCwxDQowOCxDb2xvcmFkbywyMDE5LEFsaXZlLDENCjA4LENvbG9yYWRvLDIwMjAsQWxpdmUsMQ0KMDgsQ29sb3JhZG8sMjAyMSxBbGl2ZSwxDQowOCxDb2xvcmFkbywyMDIxLERlYWQsMg0KMDgsQ29sb3JhZG8sMjAyMyxBbGl2ZSwxDQowOCxDb2xvcmFkbywyMDIzLERlYWQsMQ0KMDgsQ29sb3JhZG8sQmVmb3JlIDE5OTMsRGVhZCwxDQowOSxDb25uZWN0aWN1dCwyMDE0LEFsaXZlLDENCjEwLERlbGF3YXJlLDIwMTgsQWxpdmUsMQ0KMTEsRGlzdHJpY3Qgb2YgQ29sdW1iaWEsMjAxOCxBbGl2ZSwyDQoxMixGbG9yaWRhLDE5OTMsQWxpdmUsMQ0KMTIsRmxvcmlkYSwyMDEwLEFsaXZlLDENCjEyLEZsb3JpZGEsMjAxMixBbGl2ZSwxDQoxNixJZGFobywxOTkzLERlYWQsMQ0KMTYsSWRhaG8sMTk5NCxEZWFkLDENCjE2LElkYWhvLDE5OTYsQWxpdmUsMg0KMTYsSWRhaG8sMTk5NyxBbGl2ZSwxDQoxNixJZGFobywxOTk4LEFsaXZlLDENCjE2LElkYWhvLDE5OTksQWxpdmUsMQ0KMTYsSWRhaG8sMTk5OSxEZWFkLDENCjE2LElkYWhvLDIwMDEsQWxpdmUsMg0KMTYsSWRhaG8sMjAwMixEZWFkLDENCjE2LElkYWhvLDIwMDMsQWxpdmUsMQ0KMTYsSWRhaG8sMjAwNixBbGl2ZSwxDQoxNixJZGFobywyMDA4LEFsaXZlLDINCjE2LElkYWhvLDIwMTAsQWxpdmUsMw0KMTYsSWRhaG8sMjAxMSxEZWFkLDENCjE2LElkYWhvLDIwMTMsQWxpdmUsMQ0KMTYsSWRhaG8sMjAxOCxBbGl2ZSwxDQoxNixJZGFobywyMDE5LEFsaXZlLDENCjE2LElkYWhvLDIwMjEsQWxpdmUsMQ0KMTYsSWRhaG8sMjAyMyxBbGl2ZSwxDQoxNixJZGFobyxCZWZvcmUgMTk5MyxBbGl2ZSwxDQoxNyxJbGxpbm9pcywxOTk2LERlYWQsMQ0KMTcsSWxsaW5vaXMsMjAwNSxBbGl2ZSwxDQoxNyxJbGxpbm9pcywyMDEyLEFsaXZlLDENCjE3LElsbGlub2lzLDIwMTUsQWxpdmUsMQ0KMTcsSWxsaW5vaXMsMjAxNixEZWFkLDENCjE3LElsbGlub2lzLDIwMTksQWxpdmUsMQ0KMTgsSW5kaWFuYSwxOTk0LERlYWQsMQ0KMTgsSW5kaWFuYSwxOTk5LERlYWQsMQ0KMTgsSW5kaWFuYSwyMDE1LEFsaXZlLDENCjE4LEluZGlhbmEsMjAxNixBbGl2ZSwxDQoxOSxJb3dhLDE5OTcsRGVhZCwxDQoxOSxJb3dhLDE5OTgsQWxpdmUsMQ0KMTksSW93YSwxOTk5LEFsaXZlLDINCjE5LElvd2EsMjAwMyxEZWFkLDENCjE5LElvd2EsMjAwOCxEZWFkLDENCjE5LElvd2EsMjAxMSxBbGl2ZSwxDQoxOSxJb3dhLDIwMTIsQWxpdmUsMQ0KMTksSW93YSwyMDE0LEFsaXZlLDENCjE5LElvd2EsMjAxNCxEZWFkLDENCjE5LElvd2EsMjAxNixBbGl2ZSwxDQoxOSxJb3dhLDIwMjEsQWxpdmUsMQ0KMjAsS2Fuc2FzLDE5OTMsQWxpdmUsMQ0KMjAsS2Fuc2FzLDE5OTMsRGVhZCwxDQoyMCxLYW5zYXMsMTk5NCxEZWFkLDENCjIwLEthbnNhcywxOTk2LEFsaXZlLDENCjIwLEthbnNhcywxOTk2LERlYWQsMQ0KMjAsS2Fuc2FzLDE5OTcsQWxpdmUsMg0KMjAsS2Fuc2FzLDE5OTgsQWxpdmUsMg0KMjAsS2Fuc2FzLDE5OTksQWxpdmUsMg0KMjAsS2Fuc2FzLDIwMDAsRGVhZCwxDQoyMCxLYW5zYXMsMjAwOCxEZWFkLDENCjIwLEthbnNhcywyMDEwLEFsaXZlLDENCjIwLEthbnNhcywyMDE3LEFsaXZlLDENCjIwLEthbnNhcywyMDIwLEFsaXZlLDINCjIwLEthbnNhcyxCZWZvcmUgMTk5MyxBbGl2ZSwxDQoyMCxLYW5zYXMsQmVmb3JlIDE5OTMsRGVhZCwxDQoyMCxLYW5zYXMsVW5rbm93bixEZWFkLDENCjIyLExvdWlzaWFuYSwxOTkzLERlYWQsMQ0KMjIsTG91aXNpYW5hLDIwMDcsQWxpdmUsMQ0KMjIsTG91aXNpYW5hLDIwMDcsRGVhZCwxDQoyMixMb3Vpc2lhbmEsMjAwOCxBbGl2ZSwyDQoyMixMb3Vpc2lhbmEsMjAxMyxBbGl2ZSwxDQoyMixMb3Vpc2lhbmEsMjAyMixEZWFkLDENCjIyLExvdWlzaWFuYSwyMDIzLEFsaXZlLDENCjIzLE1haW5lLDIwMTEsQWxpdmUsMQ0KMjQsTWFyeWxhbmQsMjAxOSxBbGl2ZSwyDQoyNSxNYXNzYWNodXNldHRzLEJlZm9yZSAxOTkzLEFsaXZlLDENCjI2LE1pY2hpZ2FuLDIwMTYsQWxpdmUsMQ0KMjYsTWljaGlnYW4sMjAyMSxBbGl2ZSwxDQoyNyxNaW5uZXNvdGEsMjAwOSxEZWFkLDENCjI3LE1pbm5lc290YSwyMDE3LEFsaXZlLDENCjMwLE1vbnRhbmEsMTk5MyxEZWFkLDINCjMwLE1vbnRhbmEsMTk5NCxBbGl2ZSwxDQozMCxNb250YW5hLDE5OTYsQWxpdmUsMQ0KMzAsTW9udGFuYSwxOTk3LEFsaXZlLDINCjMwLE1vbnRhbmEsMTk5OCxBbGl2ZSwyDQozMCxNb250YW5hLDE5OTgsRGVhZCwxDQozMCxNb250YW5hLDE5OTksQWxpdmUsMg0KMzAsTW9udGFuYSwyMDAwLEFsaXZlLDQNCjMwLE1vbnRhbmEsMjAwMSxBbGl2ZSwyDQozMCxNb250YW5hLDIwMDMsQWxpdmUsMw0KMzAsTW9udGFuYSwyMDAzLERlYWQsMg0KMzAsTW9udGFuYSwyMDA0LEFsaXZlLDENCjMwLE1vbnRhbmEsMjAwNCxEZWFkLDENCjMwLE1vbnRhbmEsMjAwNSxBbGl2ZSwxDQozMCxNb250YW5hLDIwMDYsQWxpdmUsMQ0KMzAsTW9udGFuYSwyMDA3LEFsaXZlLDENCjMwLE1vbnRhbmEsMjAwNyxEZWFkLDENCjMwLE1vbnRhbmEsMjAwOCxBbGl2ZSwxDQozMCxNb250YW5hLDIwMDgsRGVhZCwxDQozMCxNb250YW5hLDIwMTEsQWxpdmUsMQ0KMzAsTW9udGFuYSwyMDExLERlYWQsMQ0KMzAsTW9udGFuYSwyMDEyLEFsaXZlLDMNCjMwLE1vbnRhbmEsMjAxMyxBbGl2ZSwxDQozMCxNb250YW5hLDIwMTMsRGVhZCwxDQozMCxNb250YW5hLDIwMTQsQWxpdmUsMQ0KMzAsTW9udGFuYSwyMDE1LEFsaXZlLDQNCjMwLE1vbnRhbmEsMjAxNixBbGl2ZSwxDQozMCxNb250YW5hLDIwMjEsQWxpdmUsMg0KMzAsTW9udGFuYSwyMDIxLERlYWQsMQ0KMzEsTmVicmFza2EsMTk5OCxBbGl2ZSwxDQozMSxOZWJyYXNrYSwyMDAyLEFsaXZlLDINCjMxLE5lYnJhc2thLDIwMDIsRGVhZCwyDQozMSxOZWJyYXNrYSwyMDAzLEFsaXZlLDENCjMxLE5lYnJhc2thLDIwMDUsRGVhZCwxDQozMSxOZWJyYXNrYSwyMDA3LERlYWQsMQ0KMzEsTmVicmFza2EsMjAwOCxEZWFkLDENCjMyLE5ldmFkYSwxOTkzLEFsaXZlLDINCjMyLE5ldmFkYSwxOTkzLERlYWQsMg0KMzIsTmV2YWRhLDE5OTQsQWxpdmUsMg0KMzIsTmV2YWRhLDE5OTUsQWxpdmUsMw0KMzIsTmV2YWRhLDE5OTUsRGVhZCwxDQozMixOZXZhZGEsMTk5NyxBbGl2ZSwxDQozMixOZXZhZGEsMTk5OCxBbGl2ZSw0DQozMixOZXZhZGEsMTk5OCxEZWFkLDENCjMyLE5ldmFkYSwxOTk5LEFsaXZlLDENCjMyLE5ldmFkYSwyMDAyLERlYWQsMQ0KMzIsTmV2YWRhLDIwMDMsQWxpdmUsMQ0KMzIsTmV2YWRhLDIwMDQsQWxpdmUsMg0KMzIsTmV2YWRhLDIwMDQsRGVhZCwxDQozMixOZXZhZGEsMjAwNSxBbGl2ZSwxDQozMixOZXZhZGEsMjAwNixBbGl2ZSwxDQozMixOZXZhZGEsMjAwNixEZWFkLDENCjMyLE5ldmFkYSwyMDEwLERlYWQsMQ0KMzIsTmV2YWRhLDIwMTEsQWxpdmUsMQ0KMzIsTmV2YWRhLDIwMTEsRGVhZCwxDQozMixOZXZhZGEsMjAxNyxEZWFkLDINCjMyLE5ldmFkYSwyMDE5LEFsaXZlLDENCjMyLE5ldmFkYSwyMDE5LERlYWQsMQ0KMzIsTmV2YWRhLDIwMjAsRGVhZCwxDQozMixOZXZhZGEsMjAyMSxEZWFkLDENCjMyLE5ldmFkYSwyMDIyLEFsaXZlLDENCjMyLE5ldmFkYSwyMDIzLEFsaXZlLDINCjMyLE5ldmFkYSwyMDIzLERlYWQsMQ0KMzIsTmV2YWRhLFVua25vd24sVW5rbm93biwxDQozMyxOZXcgSGFtcHNoaXJlLDIwMTksRGVhZCwxDQozNSxOZXcgTWV4aWNvLDE5OTMsQWxpdmUsOA0KMzUsTmV3IE1leGljbywxOTkzLERlYWQsMTANCjM1LE5ldyBNZXhpY28sMTk5NCxBbGl2ZSwyDQozNSxOZXcgTWV4aWNvLDE5OTQsRGVhZCwzDQozNSxOZXcgTWV4aWNvLDE5OTUsQWxpdmUsMg0KMzUsTmV3IE1leGljbywxOTk1LERlYWQsMQ0KMzUsTmV3IE1leGljbywxOTk2LEFsaXZlLDENCjM1LE5ldyBNZXhpY28sMTk5NyxBbGl2ZSwyDQozNSxOZXcgTWV4aWNvLDE5OTgsQWxpdmUsMg0KMzUsTmV3IE1leGljbywxOTk4LERlYWQsNA0KMzUsTmV3IE1leGljbywxOTk5LEFsaXZlLDUNCjM1LE5ldyBNZXhpY28sMTk5OSxEZWFkLDUNCjM1LE5ldyBNZXhpY28sMjAwMCxBbGl2ZSw3DQozNSxOZXcgTWV4aWNvLDIwMDAsRGVhZCwzDQozNSxOZXcgTWV4aWNvLDIwMDEsQWxpdmUsMg0KMzUsTmV3IE1leGljbywyMDAzLEFsaXZlLDENCjM1LE5ldyBNZXhpY28sMjAwNCxBbGl2ZSwzDQozNSxOZXcgTWV4aWNvLDIwMDQsRGVhZCwxDQozNSxOZXcgTWV4aWNvLDIwMDUsQWxpdmUsMQ0KMzUsTmV3IE1leGljbywyMDA2LEFsaXZlLDUNCjM1LE5ldyBNZXhpY28sMjAwNixEZWFkLDMNCjM1LE5ldyBNZXhpY28sMjAwNyxBbGl2ZSwzDQozNSxOZXcgTWV4aWNvLDIwMDgsRGVhZCwxDQozNSxOZXcgTWV4aWNvLDIwMDksQWxpdmUsNQ0KMzUsTmV3IE1leGljbywyMDEwLEFsaXZlLDENCjM1LE5ldyBNZXhpY28sMjAxMCxEZWFkLDENCjM1LE5ldyBNZXhpY28sMjAxMSxBbGl2ZSwyDQozNSxOZXcgTWV4aWNvLDIwMTEsRGVhZCwzDQozNSxOZXcgTWV4aWNvLDIwMTIsRGVhZCwxDQozNSxOZXcgTWV4aWNvLDIwMTMsQWxpdmUsMQ0KMzUsTmV3IE1leGljbywyMDEzLERlYWQsMg0KMzUsTmV3IE1leGljbywyMDE0LEFsaXZlLDMNCjM1LE5ldyBNZXhpY28sMjAxNCxEZWFkLDMNCjM1LE5ldyBNZXhpY28sMjAxNSxBbGl2ZSwxDQozNSxOZXcgTWV4aWNvLDIwMTYsQWxpdmUsMw0KMzUsTmV3IE1leGljbywyMDE2LERlYWQsNQ0KMzUsTmV3IE1leGljbywyMDE3LEFsaXZlLDMNCjM1LE5ldyBNZXhpY28sMjAxNyxEZWFkLDINCjM1LE5ldyBNZXhpY28sMjAxOSxBbGl2ZSwxDQozNSxOZXcgTWV4aWNvLDIwMTksRGVhZCwyDQozNSxOZXcgTWV4aWNvLDIwMjAsQWxpdmUsMQ0KMzUsTmV3IE1leGljbywyMDIxLEFsaXZlLDENCjM1LE5ldyBNZXhpY28sMjAyMixBbGl2ZSwyDQozNSxOZXcgTWV4aWNvLDIwMjIsRGVhZCwxDQozNSxOZXcgTWV4aWNvLDIwMjMsQWxpdmUsNQ0KMzUsTmV3IE1leGljbywyMDIzLERlYWQsMg0KMzUsTmV3IE1leGljbyxCZWZvcmUgMTk5MyxBbGl2ZSwyDQozNSxOZXcgTWV4aWNvLEJlZm9yZSAxOTkzLERlYWQsMQ0KMzYsTmV3IFlvcmssMTk5NSxEZWFkLDENCjM2LE5ldyBZb3JrLDIwMTEsRGVhZCwxDQozNixOZXcgWW9yaywyMDEyLEFsaXZlLDENCjM2LE5ldyBZb3JrLDIwMTcsQWxpdmUsMQ0KMzYsTmV3IFlvcmssMjAxNyxVbmtub3duLDENCjM2LE5ldyBZb3JrLDIwMjAsQWxpdmUsMQ0KMzcsTm9ydGggQ2Fyb2xpbmEsMTk5NSxBbGl2ZSwxDQozOCxOb3J0aCBEYWtvdGEsMTk5MyxEZWFkLDENCjM4LE5vcnRoIERha290YSwyMDAwLEFsaXZlLDINCjM4LE5vcnRoIERha290YSwyMDA2LEFsaXZlLDENCjM4LE5vcnRoIERha290YSwyMDA2LERlYWQsMQ0KMzgsTm9ydGggRGFrb3RhLDIwMDgsRGVhZCwxDQozOCxOb3J0aCBEYWtvdGEsMjAwOSxBbGl2ZSwxDQozOCxOb3J0aCBEYWtvdGEsMjAxNCxBbGl2ZSwxDQozOCxOb3J0aCBEYWtvdGEsMjAxNCxEZWFkLDENCjM4LE5vcnRoIERha290YSwyMDE1LEFsaXZlLDENCjM4LE5vcnRoIERha290YSwyMDE2LEFsaXZlLDENCjM4LE5vcnRoIERha290YSwyMDE4LERlYWQsMQ0KMzgsTm9ydGggRGFrb3RhLDIwMjEsQWxpdmUsMQ0KMzgsTm9ydGggRGFrb3RhLDIwMjEsRGVhZCwxDQozOCxOb3J0aCBEYWtvdGEsMjAyMixBbGl2ZSwxDQozOCxOb3J0aCBEYWtvdGEsQmVmb3JlIDE5OTMsQWxpdmUsMg0KMzgsTm9ydGggRGFrb3RhLEJlZm9yZSAxOTkzLERlYWQsMw0KNDAsT2tsYWhvbWEsMTk5NixBbGl2ZSwxDQo0MCxPa2xhaG9tYSwyMDAxLERlYWQsMQ0KNDAsT2tsYWhvbWEsMjAwMixEZWFkLDENCjQwLE9rbGFob21hLDIwMTMsRGVhZCwyDQo0MCxPa2xhaG9tYSwyMDE0LERlYWQsMQ0KNDAsT2tsYWhvbWEsMjAxOCxBbGl2ZSwxDQo0MCxPa2xhaG9tYSwyMDE5LEFsaXZlLDENCjQwLE9rbGFob21hLDIwMjIsQWxpdmUsMQ0KNDEsT3JlZ29uLDE5OTUsQWxpdmUsMQ0KNDEsT3JlZ29uLDE5OTUsRGVhZCwyDQo0MSxPcmVnb24sMTk5NixBbGl2ZSwxDQo0MSxPcmVnb24sMjAwNSxBbGl2ZSwyDQo0MSxPcmVnb24sMjAwNixEZWFkLDENCjQxLE9yZWdvbiwyMDA3LEFsaXZlLDENCjQxLE9yZWdvbiwyMDA5LEFsaXZlLDINCjQxLE9yZWdvbiwyMDEwLEFsaXZlLDMNCjQxLE9yZWdvbiwyMDExLEFsaXZlLDENCjQxLE9yZWdvbiwyMDExLERlYWQsMQ0KNDEsT3JlZ29uLDIwMTIsQWxpdmUsMg0KNDEsT3JlZ29uLDIwMTMsQWxpdmUsMQ0KNDEsT3JlZ29uLDIwMTQsQWxpdmUsMQ0KNDEsT3JlZ29uLDIwMTYsQWxpdmUsMQ0KNDEsT3JlZ29uLDIwMTcsQWxpdmUsMQ0KNDEsT3JlZ29uLDIwMTgsQWxpdmUsMQ0KNDEsT3JlZ29uLDIwMjAsQWxpdmUsMg0KNDEsT3JlZ29uLDIwMjIsQWxpdmUsMQ0KNDEsT3JlZ29uLDIwMjMsQWxpdmUsMQ0KNDEsT3JlZ29uLEJlZm9yZSAxOTkzLERlYWQsMQ0KNDIsUGVubnN5bHZhbmlhLDE5OTMsQWxpdmUsMQ0KNDIsUGVubnN5bHZhbmlhLDE5OTcsRGVhZCwyDQo0MixQZW5uc3lsdmFuaWEsMTk5OSxBbGl2ZSwyDQo0MixQZW5uc3lsdmFuaWEsMjAwNyxBbGl2ZSwyDQo0MixQZW5uc3lsdmFuaWEsMjAxMixEZWFkLDENCjQyLFBlbm5zeWx2YW5pYSwyMDIyLERlYWQsMQ0KNDQsUmhvZGUgSXNsYW5kLDE5OTQsRGVhZCwxDQo0NixTb3V0aCBEYWtvdGEsMTk5NSxBbGl2ZSwzDQo0NixTb3V0aCBEYWtvdGEsMTk5NyxBbGl2ZSwxDQo0NixTb3V0aCBEYWtvdGEsMjAwMCxBbGl2ZSwxDQo0NixTb3V0aCBEYWtvdGEsMjAwMixBbGl2ZSwxDQo0NixTb3V0aCBEYWtvdGEsMjAwNCxBbGl2ZSwxDQo0NixTb3V0aCBEYWtvdGEsMjAwNSxBbGl2ZSwxDQo0NixTb3V0aCBEYWtvdGEsMjAwNSxEZWFkLDENCjQ2LFNvdXRoIERha290YSwyMDA2LEFsaXZlLDENCjQ2LFNvdXRoIERha290YSwyMDA2LERlYWQsMQ0KNDYsU291dGggRGFrb3RhLDIwMDcsRGVhZCwxDQo0NixTb3V0aCBEYWtvdGEsMjAxMSxBbGl2ZSwxDQo0NixTb3V0aCBEYWtvdGEsMjAxMixEZWFkLDENCjQ2LFNvdXRoIERha290YSwyMDE5LEFsaXZlLDENCjQ2LFNvdXRoIERha290YSwyMDE5LERlYWQsMQ0KNDYsU291dGggRGFrb3RhLDIwMjAsQWxpdmUsMQ0KNDYsU291dGggRGFrb3RhLDIwMjIsQWxpdmUsMQ0KNDYsU291dGggRGFrb3RhLEJlZm9yZSAxOTkzLEFsaXZlLDINCjQ2LFNvdXRoIERha290YSxCZWZvcmUgMTk5MyxEZWFkLDENCjQ3LFRlbm5lc3NlZSwyMDE2LEFsaXZlLDENCjQ3LFRlbm5lc3NlZSwyMDE3LEFsaXZlLDENCjQ4LFRleGFzLDE5OTMsRGVhZCwxDQo0OCxUZXhhcywxOTk0LEFsaXZlLDENCjQ4LFRleGFzLDE5OTUsQWxpdmUsMQ0KNDgsVGV4YXMsMTk5NSxEZWFkLDENCjQ4LFRleGFzLDE5OTYsQWxpdmUsMQ0KNDgsVGV4YXMsMTk5NixEZWFkLDINCjQ4LFRleGFzLDE5OTcsQWxpdmUsMw0KNDgsVGV4YXMsMTk5NyxEZWFkLDENCjQ4LFRleGFzLDE5OTksQWxpdmUsMg0KNDgsVGV4YXMsMjAwMCxBbGl2ZSwyDQo0OCxUZXhhcywyMDAxLEFsaXZlLDENCjQ4LFRleGFzLDIwMDIsRGVhZCwzDQo0OCxUZXhhcywyMDAzLEFsaXZlLDQNCjQ4LFRleGFzLDIwMDMsRGVhZCwyDQo0OCxUZXhhcywyMDA0LEFsaXZlLDENCjQ4LFRleGFzLDIwMDUsQWxpdmUsMg0KNDgsVGV4YXMsMjAwNSxEZWFkLDINCjQ4LFRleGFzLDIwMDYsQWxpdmUsMg0KNDgsVGV4YXMsMjAwNyxBbGl2ZSwyDQo0OCxUZXhhcywyMDA3LERlYWQsMQ0KNDgsVGV4YXMsMjAwOCxBbGl2ZSwxDQo0OCxUZXhhcywyMDEzLEFsaXZlLDENCjQ4LFRleGFzLDIwMTQsQWxpdmUsNQ0KNDgsVGV4YXMsMjAxNSxBbGl2ZSwyDQo0OCxUZXhhcywyMDE3LEFsaXZlLDINCjQ4LFRleGFzLDIwMTgsQWxpdmUsMQ0KNDgsVGV4YXMsMjAyMSxBbGl2ZSwxDQo0OCxUZXhhcyxCZWZvcmUgMTk5MyxEZWFkLDENCjQ5LFV0YWgsMTk5NCxBbGl2ZSw0DQo0OSxVdGFoLDE5OTQsRGVhZCwxDQo0OSxVdGFoLDE5OTYsQWxpdmUsMQ0KNDksVXRhaCwxOTk2LERlYWQsMQ0KNDksVXRhaCwxOTk4LEFsaXZlLDINCjQ5LFV0YWgsMjAwMCxBbGl2ZSwzDQo0OSxVdGFoLDIwMDAsRGVhZCwyDQo0OSxVdGFoLDIwMDEsRGVhZCwxDQo0OSxVdGFoLDIwMDIsQWxpdmUsMw0KNDksVXRhaCwyMDAyLERlYWQsMQ0KNDksVXRhaCwyMDAzLEFsaXZlLDINCjQ5LFV0YWgsMjAwNCxBbGl2ZSwxDQo0OSxVdGFoLDIwMDgsRGVhZCwxDQo0OSxVdGFoLDIwMDksRGVhZCwxDQo0OSxVdGFoLDIwMTIsRGVhZCwyDQo0OSxVdGFoLDIwMTQsQWxpdmUsMQ0KNDksVXRhaCwyMDE0LERlYWQsMg0KNDksVXRhaCwyMDE1LEFsaXZlLDINCjQ5LFV0YWgsMjAxNixEZWFkLDINCjQ5LFV0YWgsMjAxNyxEZWFkLDENCjQ5LFV0YWgsMjAxNyxVbmtub3duLDENCjQ5LFV0YWgsMjAxOCxBbGl2ZSwxDQo0OSxVdGFoLDIwMTksQWxpdmUsMQ0KNDksVXRhaCwyMDIwLEFsaXZlLDENCjQ5LFV0YWgsMjAyMixBbGl2ZSwxDQo0OSxVdGFoLDIwMjMsQWxpdmUsMQ0KNDksVXRhaCwyMDIzLERlYWQsMQ0KNDksVXRhaCxCZWZvcmUgMTk5MyxBbGl2ZSwzDQo0OSxVdGFoLEJlZm9yZSAxOTkzLERlYWQsNA0KNTAsVmVybW9udCwyMDAwLEFsaXZlLDENCjUwLFZlcm1vbnQsMjAxNixBbGl2ZSwxDQo1MSxWaXJnaW5pYSwyMDA0LERlYWQsMQ0KNTMsV2FzaGluZ3RvbiwxOTk0LEFsaXZlLDENCjUzLFdhc2hpbmd0b24sMTk5NCxEZWFkLDENCjUzLFdhc2hpbmd0b24sMTk5NSxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLDE5OTUsRGVhZCwyDQo1MyxXYXNoaW5ndG9uLDE5OTYsQWxpdmUsMg0KNTMsV2FzaGluZ3RvbiwxOTk2LERlYWQsMg0KNTMsV2FzaGluZ3RvbiwxOTk3LEFsaXZlLDINCjUzLFdhc2hpbmd0b24sMTk5NyxEZWFkLDENCjUzLFdhc2hpbmd0b24sMTk5OCxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLDE5OTksQWxpdmUsNA0KNTMsV2FzaGluZ3RvbiwxOTk5LERlYWQsMQ0KNTMsV2FzaGluZ3RvbiwyMDAwLEFsaXZlLDENCjUzLFdhc2hpbmd0b24sMjAwMSxBbGl2ZSwxDQo1MyxXYXNoaW5ndG9uLDIwMDIsQWxpdmUsMQ0KNTMsV2FzaGluZ3RvbiwyMDAzLEFsaXZlLDENCjUzLFdhc2hpbmd0b24sMjAwMyxEZWFkLDENCjUzLFdhc2hpbmd0b24sMjAwNCxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLDIwMDUsQWxpdmUsMg0KNTMsV2FzaGluZ3RvbiwyMDA1LERlYWQsMQ0KNTMsV2FzaGluZ3RvbiwyMDA2LEFsaXZlLDENCjUzLFdhc2hpbmd0b24sMjAwNixEZWFkLDINCjUzLFdhc2hpbmd0b24sMjAwNyxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLDIwMDgsQWxpdmUsMQ0KNTMsV2FzaGluZ3RvbiwyMDA4LERlYWQsMQ0KNTMsV2FzaGluZ3RvbiwyMDA5LEFsaXZlLDINCjUzLFdhc2hpbmd0b24sMjAwOSxEZWFkLDENCjUzLFdhc2hpbmd0b24sMjAxMCxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLDIwMTEsQWxpdmUsMQ0KNTMsV2FzaGluZ3RvbiwyMDExLERlYWQsMQ0KNTMsV2FzaGluZ3RvbiwyMDEyLERlYWQsMg0KNTMsV2FzaGluZ3RvbiwyMDE0LEFsaXZlLDENCjUzLFdhc2hpbmd0b24sMjAxNSxBbGl2ZSwxDQo1MyxXYXNoaW5ndG9uLDIwMTYsQWxpdmUsMQ0KNTMsV2FzaGluZ3RvbiwyMDE3LEFsaXZlLDINCjUzLFdhc2hpbmd0b24sMjAxNyxEZWFkLDMNCjUzLFdhc2hpbmd0b24sMjAxOCxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLDIwMTksQWxpdmUsMQ0KNTMsV2FzaGluZ3RvbiwyMDIxLEFsaXZlLDENCjUzLFdhc2hpbmd0b24sMjAyMyxBbGl2ZSwyDQo1MyxXYXNoaW5ndG9uLEJlZm9yZSAxOTkzLERlYWQsMQ0KNTQsV2VzdCBWaXJnaW5pYSwyMDA0LEFsaXZlLDENCjU0LFdlc3QgVmlyZ2luaWEsMjAxMixEZWFkLDENCjU1LFdpc2NvbnNpbiwxOTk3LEFsaXZlLDENCjU1LFdpc2NvbnNpbiwyMDE1LERlYWQsMQ0KNTUsV2lzY29uc2luLDIwMTYsQWxpdmUsMg0KNTUsV2lzY29uc2luLDIwMTcsQWxpdmUsMQ0KNTYsV3lvbWluZywxOTkzLERlYWQsMQ0KNTYsV3lvbWluZywxOTk5LERlYWQsMQ0KNTYsV3lvbWluZywyMDAyLERlYWQsMQ0KNTYsV3lvbWluZywyMDAzLERlYWQsMQ0KNTYsV3lvbWluZywyMDA0LEFsaXZlLDINCjU2LFd5b21pbmcsMjAwNSxBbGl2ZSwxDQo1NixXeW9taW5nLDIwMDgsRGVhZCwyDQo1NixXeW9taW5nLDIwMTEsRGVhZCwxDQo1NixXeW9taW5nLDIwMTIsQWxpdmUsMQ0KNTYsV3lvbWluZywyMDE0LEFsaXZlLDENCjU2LFd5b21pbmcsMjAxNSxBbGl2ZSwxDQo1NixXeW9taW5nLDIwMTYsRGVhZCwxDQo1NixXeW9taW5nLDIwMTcsQWxpdmUsMQ0KNTYsV3lvbWluZywyMDE4LEFsaXZlLDINCjU2LFd5b21pbmcsMjAyMCxBbGl2ZSwxDQo1NixXeW9taW5nLDIwMjIsQWxpdmUsMQ0K\", BinaryEncoding.Base64), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"state_fips\", type text}, {\"state_name\", type text}, {\"onset_period\", type text}, {\"outcome\", type text}, {\"cases\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "WHO Reports",
+        "columns": [
+          {
+            "name": "Event ID",
+            "sourceColumn": "event_id",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Report ID",
+            "sourceColumn": "report_id",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Published date",
+            "sourceColumn": "published_date",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "As of date",
+            "sourceColumn": "as_of_date",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Confirmed",
+            "sourceColumn": "confirmed",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Probable",
+            "sourceColumn": "probable",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Suspected",
+            "sourceColumn": "suspected",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Inconclusive",
+            "sourceColumn": "inconclusive",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reported deaths",
+            "sourceColumn": "reported_deaths",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Confirmed deaths",
+            "sourceColumn": "confirmed_deaths",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Probable deaths",
+            "sourceColumn": "probable_deaths",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "sourceColumn": "status",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Revision note",
+            "sourceColumn": "revision_note",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source URL",
+            "sourceColumn": "source_url",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reported total",
+            "sourceColumn": "total_reported",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reported death ratio percent",
+            "sourceColumn": "reported_death_ratio_pct",
+            "dataType": "double",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "WHO report date",
+            "expression": "MAX('WHO Reports'[Published date])",
+            "formatString": ""
+          },
+          {
+            "name": "WHO total reported",
+            "expression": "VAR lastReport = [WHO report date] RETURN CALCULATE(MAX('WHO Reports'[Reported total]), KEEPFILTERS('WHO Reports'[Published date] = lastReport))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "WHO confirmed",
+            "expression": "VAR lastReport = [WHO report date] RETURN CALCULATE(MAX('WHO Reports'[Confirmed]), KEEPFILTERS('WHO Reports'[Published date] = lastReport))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "WHO probable",
+            "expression": "VAR lastReport = [WHO report date] RETURN CALCULATE(MAX('WHO Reports'[Probable]), KEEPFILTERS('WHO Reports'[Published date] = lastReport))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "WHO suspected",
+            "expression": "VAR lastReport = [WHO report date] RETURN CALCULATE(MAX('WHO Reports'[Suspected]), KEEPFILTERS('WHO Reports'[Published date] = lastReport))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "WHO inconclusive",
+            "expression": "VAR lastReport = [WHO report date] RETURN CALCULATE(MAX('WHO Reports'[Inconclusive]), KEEPFILTERS('WHO Reports'[Published date] = lastReport))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "WHO reported deaths",
+            "expression": "VAR lastReport = [WHO report date] RETURN CALCULATE(MAX('WHO Reports'[Reported deaths]), KEEPFILTERS('WHO Reports'[Published date] = lastReport))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "WHO death ratio",
+            "expression": "DIVIDE([WHO reported deaths],[WHO total reported])",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "WHO Reports",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Binary.FromText(\"ZXZlbnRfaWQscmVwb3J0X2lkLHB1Ymxpc2hlZF9kYXRlLGFzX29mX2RhdGUsY29uZmlybWVkLHByb2JhYmxlLHN1c3BlY3RlZCxpbmNvbmNsdXNpdmUscmVwb3J0ZWRfZGVhdGhzLGNvbmZpcm1lZF9kZWF0aHMscHJvYmFibGVfZGVhdGhzLHN0YXR1cyxyZXZpc2lvbl9ub3RlLHNvdXJjZV91cmwsdG90YWxfcmVwb3J0ZWQscmVwb3J0ZWRfZGVhdGhfcmF0aW9fcGN0DQptdi1ob25kaXVzLTIwMjYsRE9ONTk5LDIwMjYtMDUtMDQsMjAyNi0wNS0wNCwyLDAsNSwwLDMsLCx1bmRlciBpbnZlc3RpZ2F0aW9uLEluaXRpYWwgcmVwb3J0OyBtb3N0IGNhc2VzIHdlcmUgc3VzcGVjdGVkLGh0dHBzOi8vd3d3Lndoby5pbnQvZW1lcmdlbmNpZXMvZGlzZWFzZS1vdXRicmVhay1uZXdzL2l0ZW0vMjAyNi1ET041OTksNyw0Mi45DQptdi1ob25kaXVzLTIwMjYsRE9ONjAwLDIwMjYtMDUtMDgsMjAyNi0wNS0wOCw2LDIsMCwwLDMsMiwxLHVuZGVyIGludmVzdGlnYXRpb24sQ2FzZSBjbGFzc2lmaWNhdGlvbnMgcmV2aXNlZCBmb2xsb3dpbmcgdGVzdGluZyxodHRwczovL3d3dy53aG8uaW50L2VtZXJnZW5jaWVzL2Rpc2Vhc2Utb3V0YnJlYWstbmV3cy9pdGVtLzIwMjYtRE9ONjAwLDgsMzcuNQ0KbXYtaG9uZGl1cy0yMDI2LERPTjYwMSwyMDI2LTA1LTEzLDIwMjYtMDUtMTMsOCwyLDAsMSwzLDIsMSx1bmRlciBpbnZlc3RpZ2F0aW9uLE9uZSByZXN1bHQgcmVtYWluZWQgaW5jb25jbHVzaXZlLGh0dHBzOi8vd3d3Lndoby5pbnQvZW1lcmdlbmNpZXMvZGlzZWFzZS1vdXRicmVhay1uZXdzL2l0ZW0vMjAyNi1ET042MDEsMTEsMjcuMw0KbXYtaG9uZGl1cy0yMDI2LERPTjYwNCwyMDI2LTA1LTI4LDIwMjYtMDUtMjcsMTEsMiwwLDAsMywyLDEsdW5kZXIgaW52ZXN0aWdhdGlvbixQcmV2aW91c2x5IGluY29uY2x1c2l2ZSByZXN1bHQgd2FzIG5lZ2F0aXZlIGFuZCByZW1vdmVkOyB0aHJlZSBhZGRpdGlvbmFsIGNvbmZpcm1lZCBjYXNlcyxodHRwczovL3d3dy53aG8uaW50L2VtZXJnZW5jaWVzL2Rpc2Vhc2Utb3V0YnJlYWstbmV3cy9pdGVtLzIwMjYtRE9ONjA0LDEzLDIzLjENCm12LWhvbmRpdXMtMjAyNixET042MTEsMjAyNi0wNy0wMiwyMDI2LTA3LTAyLDEyLDEsMCwwLDMsMiwxLGNvbnRhaW5lZCxPbmUgcHJvYmFibGUgY2FzZSBiZWNhbWUgbGFib3JhdG9yeS1jb25maXJtZWQ7IFdITyByZXBvcnRlZCBjb250YWlubWVudCxodHRwczovL3d3dy53aG8uaW50L2VtZXJnZW5jaWVzL2Rpc2Vhc2Utb3V0YnJlYWstbmV3cy9pdGVtLzIwMjYtRE9ONjExLDEzLDIzLjENCg==\", BinaryEncoding.Base64), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"event_id\", type text}, {\"report_id\", type text}, {\"published_date\", type text}, {\"as_of_date\", type text}, {\"confirmed\", Int64.Type}, {\"probable\", Int64.Type}, {\"suspected\", Int64.Type}, {\"inconclusive\", Int64.Type}, {\"reported_deaths\", Int64.Type}, {\"confirmed_deaths\", Int64.Type}, {\"probable_deaths\", Int64.Type}, {\"status\", type text}, {\"revision_note\", type text}, {\"source_url\", type text}, {\"total_reported\", Int64.Type}, {\"reported_death_ratio_pct\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Quality",
+        "columns": [
+          {
+            "name": "Check",
+            "sourceColumn": "check",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Value",
+            "sourceColumn": "value",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Note",
+            "sourceColumn": "note",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [],
+        "partitions": [
+          {
+            "name": "Quality",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Binary.FromText(\"Y2hlY2ssdmFsdWUsbm90ZQ0KVmFsaWRhdGlvbixwYXNzZWQsU25hcHNob3QgY2hlY2tzIHBhc3NlZA0KQ0RDIHJhdyBhZ2dyZWdhdGUgcm93cyw3OTksUHVibGlzaGVkIHNvdXJjZSByZWNvcmRzDQpDREMgdW5pcXVlIGdyb3Vwcyw1MTgsQWdncmVnYXRlIHN0YXRlL29uc2V0L291dGNvbWUNCkNEQyBjYXNlcyw4OTAsUmVjb25jaWxlcyB0byBvZmZpY2lhbCBuYXRpb25hbCB0b3RhbA0KVW5rbm93biBvdXRjb21lLDUsS2VlcCBkaXN0aW5jdCBmcm9tIHplcm8NClVua25vd24gb25zZXQsMixSZXRhaW5lZCBvdXRzaWRlIG51bWVyaWMgeWVhcnMNCkJlZm9yZSAxOTkzLDMxLFJldHJvc3BlY3RpdmUgb25zZXQNCldITyByZXZpZXdlZCByZXBvcnRzLDUsQ3VtdWxhdGl2ZSBzbmFwc2hvdHM7IG5vdCBhZGRpdGl2ZQ0KQ0RDIHNvdXJjZSByZXRyaWV2ZWQsMjAyNi0xMi0yMyxDYXNlcyBjb25maXJtZWQgdGhyb3VnaCAyMDIzOyBvbnNldCB5ZWFyIChpbmNsdWRpbmcgcmV0cm9zcGVjdGl2ZSBwcmUtMTk5MyBhbmQgdW5rbm93bikNCldITyByZXZpZXcgZGF0ZSwyMDI2LTEyLTIzLCI1IHB1Ymxpc2hlZCByZXBvcnRzLCA0IE1heeKAkzIgSnVseSAyMDI2Ig0K\", BinaryEncoding.Base64), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"check\", type text}, {\"value\", type text}, {\"note\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"US Surveillance\", \"WHO Reports\", \"Quality\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "6f4cf463caa2a6681c35",
+  "position": {
+    "x": 20,
+    "y": 65,
+    "width": 610,
+    "height": 190,
+    "z": 1000,
+    "tabOrder": 85
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "US reported cases"
+                }
+              },
+              "queryRef": "US Surveillance.US reported cases",
+              "nativeQueryRef": "US reported cases"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "US recorded deaths"
+                }
+              },
+              "queryRef": "US Surveillance.US recorded deaths",
+              "nativeQueryRef": "US recorded deaths"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "US known outcome ratio"
+                }
+              },
+              "queryRef": "US Surveillance.US known outcome ratio",
+              "nativeQueryRef": "US known outcome ratio"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "26D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'CDC | confirmed through 2023'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

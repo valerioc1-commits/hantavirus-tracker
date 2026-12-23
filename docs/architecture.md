@@ -10,7 +10,7 @@ flowchart LR
   DB --> S[SQL views: years, states, report history and latest]
   S --> CSV[CSV and JSON exports]
   CSV --> HTML[Interactive self-contained dashboard]
-  CSV --> PBI[Power BI semantic-model handoff]
+  CSV --> PBI[Power BI editable report draft]
   A[GitHub Actions] --> T[Build and unit tests]
   A --> C[Source reachability and candidate check]
   C --> H[Human review before updating snapshots]
@@ -25,7 +25,7 @@ flowchart LR
 - WHO cumulative snapshot totals classified and latest report isolated.
 - Repeat build from repository root without dependencies, and verify generated outputs.
 - Source check failure is visible; no unreviewed updates published by automation.
-- Browser demo operates offline without an account. Power BI native report must be rebuilt and checked before claiming publication.
+- Browser demo operates offline without an account. Power BI native report draft must be opened and checked in Desktop before claiming publication.
 - Original repository remains available on main. This is a development branch pending Christine's review.
 
 ## Future extensions

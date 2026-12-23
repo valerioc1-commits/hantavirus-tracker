@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "aea52b3564d6e9cde477",
+  "position": {
+    "x": 650,
+    "y": 270,
+    "width": 610,
+    "height": 380,
+    "z": 1000,
+    "tabOrder": 920
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "Published date"
+                }
+              },
+              "queryRef": "WHO Reports.Published date",
+              "nativeQueryRef": "Published date",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO total reported"
+                }
+              },
+              "queryRef": "WHO Reports.WHO total reported",
+              "nativeQueryRef": "WHO total reported"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO confirmed"
+                }
+              },
+              "queryRef": "WHO Reports.WHO confirmed",
+              "nativeQueryRef": "WHO confirmed"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "WHO Reports"
+                  }
+                },
+                "Property": "Published date"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'WHO report snapshots (not additive)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

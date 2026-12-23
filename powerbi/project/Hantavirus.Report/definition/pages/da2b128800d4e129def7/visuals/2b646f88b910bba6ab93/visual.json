@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "2b646f88b910bba6ab93",
+  "position": {
+    "x": 650,
+    "y": 290,
+    "width": 610,
+    "height": 360,
+    "z": 1000,
+    "tabOrder": 940
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "Onset period"
+                }
+              },
+              "queryRef": "US Surveillance.Onset period",
+              "nativeQueryRef": "Onset period",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "US Surveillance"
+                    }
+                  },
+                  "Property": "US reported cases"
+                }
+              },
+              "queryRef": "US Surveillance.US reported cases",
+              "nativeQueryRef": "US reported cases"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "US Surveillance"
+                  }
+                },
+                "Property": "Onset period"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cases by onset period (includes retrospective and unknown)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

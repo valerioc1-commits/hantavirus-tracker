@@ -220,3 +220,6 @@ __marimo__/
 # V2 generated local SQLite and unreviewed source candidates
 data/processed/*.sqlite
 data/candidates/
+
+# Power BI local cache and user-specific state
+**/.pbi/

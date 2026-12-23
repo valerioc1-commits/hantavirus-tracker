@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "48933cd5bfdd8ca23cac",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "width": 610,
+    "height": 240,
+    "z": 1000,
+    "tabOrder": 240
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "Published date"
+                }
+              },
+              "queryRef": "WHO Reports.Published date",
+              "nativeQueryRef": "Published date",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO confirmed"
+                }
+              },
+              "queryRef": "WHO Reports.WHO confirmed",
+              "nativeQueryRef": "WHO confirmed"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO probable"
+                }
+              },
+              "queryRef": "WHO Reports.WHO probable",
+              "nativeQueryRef": "WHO probable"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO suspected"
+                }
+              },
+              "queryRef": "WHO Reports.WHO suspected",
+              "nativeQueryRef": "WHO suspected"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO inconclusive"
+                }
+              },
+              "queryRef": "WHO Reports.WHO inconclusive",
+              "nativeQueryRef": "WHO inconclusive"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "WHO Reports"
+                  }
+                },
+                "Property": "Published date"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Case classification by report'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "33d5161de3e3e168ed42",
+  "position": {
+    "x": 650,
+    "y": 65,
+    "width": 610,
+    "height": 190,
+    "z": 1000,
+    "tabOrder": 715
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO total reported"
+                }
+              },
+              "queryRef": "WHO Reports.WHO total reported",
+              "nativeQueryRef": "WHO total reported"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO confirmed"
+                }
+              },
+              "queryRef": "WHO Reports.WHO confirmed",
+              "nativeQueryRef": "WHO confirmed"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "WHO Reports"
+                    }
+                  },
+                  "Property": "WHO reported deaths"
+                }
+              },
+              "queryRef": "WHO Reports.WHO reported deaths",
+              "nativeQueryRef": "WHO reported deaths"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "26D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'WHO | MV Hondius, July 2, 2026 final report'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

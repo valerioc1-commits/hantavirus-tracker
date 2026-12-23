@@ -1,0 +1,11 @@
+check,value,note
+Validation,passed,Snapshot checks passed
+CDC raw aggregate rows,799,Published source records
+CDC unique groups,518,Aggregate state/onset/outcome
+CDC cases,890,Reconciles to official national total
+Unknown outcome,5,Keep distinct from zero
+Unknown onset,2,Retained outside numeric years
+Before 1993,31,Retrospective onset
+WHO reviewed reports,5,Cumulative snapshots; not additive
+CDC source retrieved,2026-12-23,Cases confirmed through 2023; onset year (including retrospective pre-1993 and unknown)
+WHO review date,2026-12-23,"5 published reports, 4 May–2 July 2026"

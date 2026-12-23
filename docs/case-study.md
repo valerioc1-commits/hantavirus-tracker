@@ -7,7 +7,7 @@ The first prototype explored automated collection of official outbreak reports, 
 1. Replaced the unrelated API with CDC's actual public aggregate annual hantavirus dataset and cross-checked it against the national published count.
 2. Transcribed five WHO outbreak reports with separate case classifications, reporting cutoffs, status and citations.
 3. Built separate SQLite fact tables, deterministic Python transformations, validation tests and analytical views.
-4. Created an interactive, account-free browser dashboard, Power BI-ready CSVs and documented the intended semantic model.
+4. Created an interactive, account-free browser dashboard, Power BI-ready CSVs and generated a portable four-page Power BI project draft.
 5. Configured CI and candidate-only source checks so that an upstream change cannot silently alter reviewed portfolio figures.
 
 ## Results
@@ -17,4 +17,4 @@ CDC's 799 aggregate source rows represent 890 cases; grouping preserves those co
 Source selection and reconciliation, dimensional modeling, Python, SQL, reproducibility, defensive data quality, version control and responsible analytical communication. The dashboard explicitly distinguishes missing from zero and historical counts from current risk. It does not claim to be a live global surveillance tool.
 
 ## Limits and next steps
-Only published aggregate data and a single documented WHO event are modeled. Publication lag, evolving case definitions and missing outcomes constrain inference. A native Power BI report and public deployment remain the next review milestones; NLP extraction is a potential human-reviewed enhancement, not a published or validated feature. No forecast or clinical use is claimed.
+Only published aggregate data and a single documented WHO event are modeled. Publication lag, evolving case definitions and missing outcomes constrain inference. Native Power BI Desktop rendering and public deployment remain the next review milestones; NLP extraction is a potential human-reviewed enhancement, not a published or validated feature. No forecast or clinical use is claimed.
