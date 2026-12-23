@@ -1,6 +1,6 @@
 # Power BI report handoff (V2)
 
-The reporting layer is deliberately independent of the old PBIX, which relied on overlapping records. An editable four-page Power BI Project draft is included at [project/Hantavirus.pbip](project/Hantavirus.pbip). Open it in Power BI Desktop and select Refresh to populate the portable embedded CSV model. Native Desktop rendering and slicer QA remain pending; do not represent it as a validated report until checked. The standalone browser dashboard is the account-free demo. To regenerate the project from reviewed CSVs, run python powerbi/build_project.py after the data build.
+The reporting layer is deliberately independent of the old PBIX, which relied on overlapping records. An editable four-page Power BI Project draft is included at [project/Hantavirus.pbip](project/Hantavirus.pbip). Open it in Power BI Desktop and select Refresh to populate the portable embedded CSV model. Native Desktop rendering and representative slicer checks passed on December 23, 2026. See the [review record](../docs/review.md). The standalone browser dashboard is the account-free demo. To regenerate the project from reviewed CSVs, run python powerbi/build_project.py after the data build.
 
 ## Import and model
 

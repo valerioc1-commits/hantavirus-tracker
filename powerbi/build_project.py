@@ -123,9 +123,21 @@ def visual(pid,key,typ,rect,roles=None,title=None,objects=None,sort=None):
 def text(pid,key,rect,title):
     visual(pid,key,"textbox",rect,title=title,objects={"general":[{"properties":{"paragraphs":[{"textRuns":[{"value":""}]}]}}]})
 
-def card(pid,key,rect,table,fields,title):
-    visual(pid,key,"cardVisual",rect,{"Data":[projection(table,f,True) for f in fields]},title=title,
-           objects={"value":[{"properties":{"fontSize":literal("26D")},"selector":{"id":"default"}}]})
+def card(pid,key,rect,table,field,title):
+    # One measure per card: no hidden fourth KPI or horizontal scrolling.
+    visual(pid,key,"cardVisual",rect,{"Data":[projection(table,field,True)]},title=title,
+           objects={
+               "value":[{"properties":{"fontSize":literal("26D")},"selector":{"id":"default"}}],
+               "label":[{"properties":{"show":literal("false")},"selector":{"id":"default"}}]
+           })
+
+def card_row(pid,key,rect,table,items):
+    x,y,width,height=rect
+    gap=10
+    width_each=(width-gap*(len(items)-1))//len(items)
+    for i,(field,label) in enumerate(items):
+        card(pid,key if i==0 else key+"-"+str(i),(x+i*(width_each+gap),y,width_each,height),
+             table,field,label)
 
 def chart(pid,key,rect,table,category,measures,title,typ="clusteredBarChart",ascending=False):
     p=projection(table,category);p["active"]=True
@@ -152,23 +164,27 @@ def report():
     overview=page("overview","Overview"); us=page("us","U.S. surveillance"); who=page("who","WHO outbreak explorer"); qa=page("qa","Data quality")
     write(DEFINITION/"pages"/"pages.json",{"$schema":REPORT_SCHEMA+"pagesMetadata/1.0.0/schema.json","pageOrder":[overview,us,who,qa],"activePageName":overview})
     text(overview,"title",(18,8,1240,45),"Hantavirus surveillance & outbreak intelligence | Historical portfolio demo")
-    card(overview,"us",(20,65,610,190),US,["US reported cases","US recorded deaths","US known outcome ratio"],"CDC | confirmed through 2023")
-    card(overview,"who",(650,65,610,190),WHO,["WHO total reported","WHO confirmed","WHO reported deaths"],"WHO | MV Hondius, July 2, 2026 final report")
+    text(overview,"us-heading",(20,60,610,40),"CDC | confirmed through 2023")
+    card_row(overview,"us",(20,105,610,150),US,[("US reported cases","Reported cases"),("US recorded deaths","Recorded deaths"),("US known outcome ratio","Known outcome ratio")])
+    text(overview,"who-heading",(650,60,610,40),"WHO | MV Hondius, July 2, 2026 final report")
+    card_row(overview,"who",(650,105,610,150),WHO,[("WHO total reported","Reported total"),("WHO confirmed","Confirmed"),("WHO reported deaths","Reported deaths")])
     chart(overview,"spatial",(20,270,610,380),US,"Reporting area",["US reported cases"],"Published cases by reporting area")
     chart(overview,"timeline",(650,270,610,380),WHO,"Published date",["WHO total reported","WHO confirmed"],"WHO report snapshots (not additive)","lineChart",True)
     text(overview,"note",(20,660,1240,45),"CDC and WHO datasets are independent. Counts are historical, not population-adjusted risk or live alerts.")
     text(us,"title",(18,8,1240,45),"U.S. surveillance | CDC public aggregate cases confirmed through 2023")
     slicer(us,"state",(20,60,400,85),US,"Reporting area");slicer(us,"period",(440,60,400,85),US,"Onset period")
-    card(us,"cards",(20,155,1240,125),US,["US reported cases","US recorded deaths","US unknown outcome","US known outcome ratio"],"Selected reports | unknown outcome excluded from ratio")
+    text(us,"kpi-heading",(20,145,1240,38),"Selected reports | unknown outcome excluded from ratio")
+    card_row(us,"cards",(20,185,1240,95),US,[("US reported cases","Reported cases"),("US recorded deaths","Recorded deaths"),("US unknown outcome","Unknown outcome"),("US known outcome ratio","Deaths / known outcomes")])
     chart(us,"statebars",(20,290,610,360),US,"Reporting area",["US reported cases"],"Cases by reporting area")
     chart(us,"periodbars",(650,290,610,360),US,"Onset period",["US reported cases"],"Cases by onset period (includes retrospective and unknown)","clusteredColumnChart",True)
     text(us,"note",(20,660,1240,45),"Reporting broadened in 2015. Absence of a published row is not evidence of zero cases.")
     text(who,"title",(18,8,1240,45),"MV Hondius | WHO cumulative report snapshots, May–July 2026")
     slicer(who,"date",(20,60,380,80),WHO,"Published date")
-    card(who,"cards",(420,60,840,150),WHO,["WHO total reported","WHO confirmed","WHO reported deaths","WHO death ratio"],"Latest report in selected context | deaths / all reported")
-    chart(who,"class",(20,220,610,240),WHO,"Published date",["WHO confirmed","WHO probable","WHO suspected","WHO inconclusive"],"Case classification by report","columnChart",True)
-    chart(who,"timeline",(650,220,610,240),WHO,"Published date",["WHO total reported","WHO confirmed"],"Reported and confirmed totals","lineChart",True)
-    table_visual(who,"reports",(20,470,1240,185),WHO,["Published date","As of date","Status","Revision note","Source URL"],"Verified WHO report history")
+    text(who,"kpi-heading",(420,60,840,60),"Latest report in selected context | deaths / all reported")
+    card_row(who,"cards",(20,145,1240,105),WHO,[("WHO total reported","Reported total"),("WHO confirmed","Confirmed"),("WHO reported deaths","Reported deaths"),("WHO death ratio","Deaths / all reported")])
+    chart(who,"class",(20,260,610,210),WHO,"Published date",["WHO confirmed","WHO probable","WHO suspected","WHO inconclusive"],"Case classification by report","columnChart",True)
+    chart(who,"timeline",(650,260,610,210),WHO,"Published date",["WHO total reported","WHO confirmed"],"Reported and confirmed totals","lineChart",True)
+    table_visual(who,"reports",(20,480,1240,175),WHO,["Published date","As of date","Status","Revision note","Source URL"],"Verified WHO report history")
     text(who,"note",(20,660,1240,45),"Each row revises the same outbreak. The final July 2 report records containment; never add cumulative reports.")
     text(qa,"title",(18,8,1240,45),"Data quality | provenance and reconciliation")
     table_visual(qa,"checks",(20,65,1240,575),QUALITY,["Check","Value","Note"],"Reviewed source and validation details")

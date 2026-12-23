@@ -3,11 +3,11 @@
   "name": "33d5161de3e3e168ed42",
   "position": {
     "x": 650,
-    "y": 65,
-    "width": 610,
-    "height": 190,
+    "y": 105,
+    "width": 196,
+    "height": 150,
     "z": 1000,
-    "tabOrder": 715
+    "tabOrder": 755
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,34 +28,6 @@
               },
               "queryRef": "WHO Reports.WHO total reported",
               "nativeQueryRef": "WHO total reported"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "WHO Reports"
-                    }
-                  },
-                  "Property": "WHO confirmed"
-                }
-              },
-              "queryRef": "WHO Reports.WHO confirmed",
-              "nativeQueryRef": "WHO confirmed"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "WHO Reports"
-                    }
-                  },
-                  "Property": "WHO reported deaths"
-                }
-              },
-              "queryRef": "WHO Reports.WHO reported deaths",
-              "nativeQueryRef": "WHO reported deaths"
             }
           ]
         }
@@ -69,6 +41,22 @@
               "expr": {
                 "Literal": {
                   "Value": "26D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -93,7 +81,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'WHO | MV Hondius, July 2, 2026 final report'"
+                  "Value": "'Reported total'"
                 }
               }
             },

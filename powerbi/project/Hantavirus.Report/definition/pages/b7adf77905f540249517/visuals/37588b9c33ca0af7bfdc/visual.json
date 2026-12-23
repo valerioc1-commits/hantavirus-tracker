@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "37588b9c33ca0af7bfdc",
   "position": {
-    "x": 420,
-    "y": 60,
-    "width": 840,
-    "height": 150,
+    "x": 20,
+    "y": 145,
+    "width": 302,
+    "height": 105,
     "z": 1000,
-    "tabOrder": 480
+    "tabOrder": 165
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,48 +28,6 @@
               },
               "queryRef": "WHO Reports.WHO total reported",
               "nativeQueryRef": "WHO total reported"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "WHO Reports"
-                    }
-                  },
-                  "Property": "WHO confirmed"
-                }
-              },
-              "queryRef": "WHO Reports.WHO confirmed",
-              "nativeQueryRef": "WHO confirmed"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "WHO Reports"
-                    }
-                  },
-                  "Property": "WHO reported deaths"
-                }
-              },
-              "queryRef": "WHO Reports.WHO reported deaths",
-              "nativeQueryRef": "WHO reported deaths"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "WHO Reports"
-                    }
-                  },
-                  "Property": "WHO death ratio"
-                }
-              },
-              "queryRef": "WHO Reports.WHO death ratio",
-              "nativeQueryRef": "WHO death ratio"
             }
           ]
         }
@@ -83,6 +41,22 @@
               "expr": {
                 "Literal": {
                   "Value": "26D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -107,7 +81,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Latest report in selected context | deaths / all reported'"
+                  "Value": "'Reported total'"
                 }
               }
             },

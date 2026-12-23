@@ -42,5 +42,25 @@ class PowerBIProjectTest(unittest.TestCase):
                 count+=1
         self.assertGreaterEqual(count,20)
 
+    def test_headline_kpis_do_not_require_card_scrolling(self):
+        expected={"Overview":6,"U.S. surveillance":4,"WHO outbreak explorer":4,"Data quality":0}
+        for pagefile in (R/"pages").glob("*/page.json"):
+            page=json.loads(pagefile.read_text(encoding="utf-8"))
+            cards=[]
+            for visualfile in (pagefile.parent/"visuals").glob("*/visual.json"):
+                v=json.loads(visualfile.read_text(encoding="utf-8"))
+                if v["visual"]["visualType"]=="cardVisual":
+                    cards.append(v)
+                    self.assertEqual(len(v["visual"]["query"]["queryState"]["Data"]["projections"]),1)
+            self.assertEqual(len(cards),expected[page["displayName"]])
+            for i,v in enumerate(cards):
+                a=v["position"]
+                for other in cards[i+1:]:
+                    b=other["position"]
+                    overlaps=(a["x"]<b["x"]+b["width"] and b["x"]<a["x"]+a["width"] and
+                              a["y"]<b["y"]+b["height"] and b["y"]<a["y"]+a["height"])
+                    self.assertFalse(overlaps)
+
+
 if __name__=="__main__":
     unittest.main()

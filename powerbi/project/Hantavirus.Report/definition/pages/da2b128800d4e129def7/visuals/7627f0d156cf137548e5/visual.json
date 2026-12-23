@@ -3,11 +3,11 @@
   "name": "7627f0d156cf137548e5",
   "position": {
     "x": 20,
-    "y": 155,
-    "width": 1240,
-    "height": 125,
+    "y": 185,
+    "width": 302,
+    "height": 95,
     "z": 1000,
-    "tabOrder": 175
+    "tabOrder": 205
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,48 +28,6 @@
               },
               "queryRef": "US Surveillance.US reported cases",
               "nativeQueryRef": "US reported cases"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "US Surveillance"
-                    }
-                  },
-                  "Property": "US recorded deaths"
-                }
-              },
-              "queryRef": "US Surveillance.US recorded deaths",
-              "nativeQueryRef": "US recorded deaths"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "US Surveillance"
-                    }
-                  },
-                  "Property": "US unknown outcome"
-                }
-              },
-              "queryRef": "US Surveillance.US unknown outcome",
-              "nativeQueryRef": "US unknown outcome"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "US Surveillance"
-                    }
-                  },
-                  "Property": "US known outcome ratio"
-                }
-              },
-              "queryRef": "US Surveillance.US known outcome ratio",
-              "nativeQueryRef": "US known outcome ratio"
             }
           ]
         }
@@ -83,6 +41,22 @@
               "expr": {
                 "Literal": {
                   "Value": "26D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -107,7 +81,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Selected reports | unknown outcome excluded from ratio'"
+                  "Value": "'Reported cases'"
                 }
               }
             },
